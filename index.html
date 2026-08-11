@@ -3,403 +3,395 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=1920, initial-scale=1">
-<title>아침 보드</title>
+<title>오늘의 영어</title>
 <style>
-  :root {
-    --bg: #0F1219;
-    --panel: #161B25;
-    --rule: #252C3A;
-    --text: #E9ECF3;
-    --muted: #77839A;
-    --amber: #F0B429;
-    --sky: #6BB3E8;
-    --warn: #E8785C;
-  }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  html, body {
-    width: 100%; height: 100%; overflow: hidden;
-    background: var(--bg); color: var(--text);
-    font-family: 'Samsung One', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif;
-    -webkit-font-smoothing: antialiased;
-  }
-  .board {
-    width: 1920px; height: 1080px;
-    transform-origin: top left;
-    padding: 54px 64px 0;
-    display: flex; flex-direction: column;
-  }
+  :root{--bg:#0E1118;--panel:#161B24;--panel2:#1D2430;--rule:#242B39;
+    --text:#E9ECF3;--muted:#7B879C;--dim:#454F66;
+    --amber:#F0B429;--sky:#6BB3E8;--sw:#4A93D9;--sua:#E07FA8;--green:#6FB463}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:100%;height:100%;overflow:hidden;background:var(--bg);color:var(--text);
+    font-family:'Samsung One','Noto Sans KR','Apple SD Gothic Neo',sans-serif;-webkit-font-smoothing:antialiased}
+  .board{width:1920px;height:1080px;transform-origin:top left;padding:26px 40px 22px;display:flex;flex-direction:column}
 
-  /* ── 상단: 시각과 출발 ── */
-  .head {
-    display: flex; align-items: flex-end; justify-content: space-between;
-    padding-bottom: 30px; border-bottom: 3px solid var(--rule);
-  }
-  .now { display: flex; align-items: baseline; gap: 26px; }
-  .clock {
-    font-size: 128px; font-weight: 200; letter-spacing: -5px; line-height: 0.85;
-    font-variant-numeric: tabular-nums;
-  }
-  .clock .sec { font-size: 46px; color: var(--muted); letter-spacing: -1px; margin-left: 6px; }
-  .datestack { padding-bottom: 8px; }
-  .date { font-size: 30px; font-weight: 500; letter-spacing: -0.5px; }
-  .lunar { font-size: 18px; color: var(--muted); margin-top: 6px; letter-spacing: 1px; }
+  /* 상단 얇은 띠 */
+  .bar{display:flex;align-items:baseline;padding-bottom:13px;border-bottom:2px solid var(--rule)}
+  .clock{font-size:40px;font-weight:300;letter-spacing:-1px;font-variant-numeric:tabular-nums;line-height:1;margin-right:20px}
+  .date{font-size:19px;color:var(--muted);margin-right:20px}
+  .cdown{font-size:19px;color:var(--amber);font-variant-numeric:tabular-nums}
+  .wxline{margin-left:auto;font-size:19px;color:var(--muted)}
+  .wxline b{color:var(--text);font-weight:500;margin:0 4px}
 
-  .departure { text-align: right; }
-  .dep-label {
-    font-size: 15px; letter-spacing: 4px; color: var(--muted);
-    text-transform: uppercase; margin-bottom: 10px;
-  }
-  .dep-time {
-    font-size: 76px; font-weight: 300; color: var(--amber);
-    font-variant-numeric: tabular-nums; line-height: 1; letter-spacing: -2px;
-  }
-  .dep-note { font-size: 19px; color: var(--muted); margin-top: 10px; }
+  /* 줄 제목 */
+  .rowhead{display:flex;align-items:baseline;margin:18px 0 11px}
+  .who{font-size:24px;font-weight:800;letter-spacing:-.5px;margin-right:14px}
+  .axis{font-size:16px;color:var(--muted);letter-spacing:1px}
+  .hint{margin-left:auto;font-size:15px;color:var(--dim)}
 
-  /* ── 본문 3단 ── */
-  .grid {
-    flex: 1; display: grid; grid-template-columns: 470px 1fr 470px;
-    gap: 0; padding: 34px 0 0;
-  }
-  .col { padding: 0 38px; }
-  .col:first-child { padding-left: 0; }
-  .col:last-child { padding-right: 0; }
-  .col + .col { border-left: 2px solid var(--rule); }
+  /* 카드 공통 — gap과 aspect-ratio는 구형 Tizen 브라우저에서 무시되므로 쓰지 않습니다 */
+  .row{display:flex}
+  .row>.c+.c{margin-left:18px}
+  .c{flex:1;display:flex;flex-direction:column;text-decoration:none;color:inherit;
+    background:var(--panel);border:3px solid var(--rule);border-radius:10px;overflow:hidden;
+    outline:none;transition:border-color .12s,transform .12s;min-width:0}
+  .c:hover,.c:focus{border-color:var(--amber);transform:translateY(-4px)}
+  .c:focus{box-shadow:0 0 0 6px rgba(240,180,41,.3)}
+  .thumb{width:100%;height:210px;background:#222A38;position:relative;overflow:hidden;flex-shrink:0}
+  .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+  .thumb .fb{position:absolute;left:0;top:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;font-size:76px}
+  .thumb .lbl{position:absolute;left:0;bottom:0;background:rgba(14,17,24,.82);
+    padding:5px 11px;font-size:14px;font-weight:700;letter-spacing:1px;border-top-right-radius:6px}
+  .body{padding:14px 16px 15px;display:flex;flex-direction:column;flex:1;min-width:0}
+  .nm{font-size:22px;font-weight:700;letter-spacing:-.4px;line-height:1.25}
+  .mt{font-size:15px;color:var(--muted);margin-top:5px}
+  .qz{font-size:15px;color:#AEB8CA;margin-top:9px;padding-top:9px;border-top:1px dashed var(--rule);line-height:1.4}
 
-  .cap {
-    font-size: 14px; letter-spacing: 4.5px; color: var(--muted);
-    text-transform: uppercase; margin-bottom: 24px;
-  }
+  /* 수아 줄 — 폭을 좁혀 썸네일이 16:9로 온전히 들어가게 합니다 */
+  .row.big{max-width:960px}
+  .row.big .c{border-width:4px}
+  .row.big .thumb{height:265px}
+  .row.big .thumb .fb{font-size:120px}
+  .row.big .nm{font-size:28px}
+  .row.big .mt{font-size:17px}
+  .row.big .qz{font-size:17px}
+  .again{position:absolute;right:10px;top:10px;background:var(--green);color:#0E1118;
+    font-size:14px;font-weight:800;padding:4px 11px;border-radius:20px;letter-spacing:.5px}
 
-  /* 날씨 */
-  .wx-now { display: flex; align-items: center; gap: 22px; margin-bottom: 28px; }
-  .wx-temp { font-size: 92px; font-weight: 200; letter-spacing: -4px; line-height: 1; }
-  .wx-side { padding-top: 8px; }
-  .wx-desc { font-size: 26px; font-weight: 500; }
-  .wx-range { font-size: 19px; color: var(--muted); margin-top: 8px; font-variant-numeric: tabular-nums; }
-  .wx-hours { display: flex; gap: 0; border-top: 1px solid var(--rule); padding-top: 20px; }
-  .wx-h { flex: 1; text-align: center; }
-  .wx-h .h { font-size: 15px; color: var(--muted); font-variant-numeric: tabular-nums; }
-  .wx-h .t { font-size: 25px; margin-top: 9px; font-variant-numeric: tabular-nums; }
-  .wx-h .p { font-size: 14px; color: var(--sky); margin-top: 7px; font-variant-numeric: tabular-nums; }
-  .wx-alert {
-    margin-top: 24px; padding: 14px 18px; border-left: 4px solid var(--sky);
-    background: rgba(107,179,232,0.09); font-size: 19px; line-height: 1.5;
-  }
-
-  /* 일정 */
-  .sched-row {
-    display: flex; gap: 20px; padding: 17px 0;
-    border-bottom: 1px solid var(--rule); align-items: baseline;
-  }
-  .sched-row:last-of-type { border-bottom: none; }
-  .sched-t {
-    font-size: 24px; color: var(--amber); width: 92px; flex-shrink: 0;
-    font-variant-numeric: tabular-nums; font-weight: 500;
-  }
-  .sched-who {
-    font-size: 14px; padding: 4px 11px; border-radius: 2px; flex-shrink: 0;
-    letter-spacing: 1px; font-weight: 700;
-  }
-  .sched-what { font-size: 25px; flex: 1; letter-spacing: -0.3px; }
-  .sched-empty { font-size: 21px; color: var(--muted); padding: 24px 0; }
-
-  /* 급식 */
-  .meal { margin-top: 40px; padding-top: 30px; border-top: 2px solid var(--rule); }
-  .meal-list { font-size: 23px; line-height: 1.85; }
-  .meal-list span { color: var(--muted); margin: 0 9px; }
-
-  /* 시세 */
-  .tick { padding: 15px 0; border-bottom: 1px solid var(--rule); display: flex; align-items: baseline; }
-  .tick:last-child { border-bottom: none; }
-  .tick-name { font-size: 21px; flex: 1; }
-  .tick-val { font-size: 23px; font-variant-numeric: tabular-nums; margin-right: 16px; }
-  .tick-chg { font-size: 19px; font-variant-numeric: tabular-nums; width: 92px; text-align: right; }
-  .up { color: var(--warn); }
-  .down { color: var(--sky); }
-
-  /* 하단 띠 */
-  .foot {
-    border-top: 3px solid var(--rule); margin-top: 26px; padding: 22px 0 0;
-    display: flex; justify-content: space-between; align-items: center;
-  }
-  .phrase { font-size: 27px; letter-spacing: -0.3px; }
-  .phrase b { color: var(--amber); font-weight: 600; }
-  .phrase i { font-style: normal; color: var(--muted); font-size: 20px; margin-left: 16px; }
-  .stat { font-size: 15px; color: var(--muted); letter-spacing: 2px; }
-
-  .dim { color: var(--muted); }
-  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  /* 하단 */
+  .foot{margin-top:auto;padding-top:14px;border-top:2px solid var(--rule);display:flex;align-items:center}
+  .word{display:flex;align-items:center}
+  .word .i{font-size:38px;line-height:1;margin-right:13px}
+  .word .e{font-size:30px;font-weight:800;letter-spacing:2px;color:var(--amber)}
+  .word .k{font-size:16px;color:var(--muted);margin-left:8px}
+  .meals{margin-left:auto;display:flex;font-size:16px;color:var(--muted);min-width:0}
+  .meals div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:500px;margin-left:24px}
+  .meals b{font-size:13px;font-weight:800;padding:2px 8px;border-radius:2px;margin-right:8px}
+  .note{font-size:14px;color:var(--dim);margin-top:9px}
 </style>
 </head>
 <body>
 <div class="board" id="board">
 
-  <div class="head">
-    <div class="now">
-      <div class="clock" id="clock">--:--<span class="sec" id="sec">00</span></div>
-      <div class="datestack">
-        <div class="date" id="date">—</div>
-        <div class="lunar" id="dday">—</div>
-      </div>
-    </div>
-    <div class="departure">
-      <div class="dep-label">등교까지</div>
-      <div class="dep-time" id="countdown">--:--</div>
-      <div class="dep-note" id="depnote">—</div>
-    </div>
+  <div class="bar">
+    <div class="clock" id="clock">--:--</div>
+    <div class="date" id="date">—</div>
+    <div class="cdown" id="cd"></div>
+    <div class="wxline" id="wxline">—</div>
   </div>
 
-  <div class="grid">
-    <div class="col">
-      <div class="cap">날씨</div>
-      <div class="wx-now">
-        <div class="wx-temp" id="wxTemp">--°</div>
-        <div class="wx-side">
-          <div class="wx-desc" id="wxDesc">불러오는 중</div>
-          <div class="wx-range" id="wxRange">—</div>
-        </div>
-      </div>
-      <div class="wx-hours" id="wxHours"></div>
-      <div class="wx-alert" id="wxAlert" style="display:none"></div>
-    </div>
-
-    <div class="col">
-      <div class="cap">오늘 일정</div>
-      <div id="sched"></div>
-      <div class="meal">
-        <div class="cap">급식</div>
-        <div class="meal-list" id="meal">불러오는 중</div>
-      </div>
-    </div>
-
-    <div class="col">
-      <div class="cap">시세</div>
-      <div id="ticks"></div>
-    </div>
+  <div class="rowhead">
+    <div class="who" style="color:var(--sw)">승우</div>
+    <div class="axis" id="axisS">—</div>
+    <div class="hint">네 개 중에 골라요</div>
   </div>
+  <div class="row" id="rowS"></div>
+
+  <div class="rowhead">
+    <div class="who" style="color:var(--sua)">수아</div>
+    <div class="axis" id="axisA">—</div>
+    <div class="hint">둘 중에 골라요 · 오른쪽은 지난번 것</div>
+  </div>
+  <div class="row big" id="rowA"></div>
 
   <div class="foot">
-    <div class="phrase" id="phrase">—</div>
-    <div class="stat" id="stat">—</div>
+    <div class="word"><div class="i" id="wI">🌤️</div>
+      <div><span class="e" id="wE">—</span><span class="k" id="wK"></span></div></div>
+    <div class="meals">
+      <div><b style="background:#4A93D922;color:#4A93D9">승우</b><span id="meal">—</span></div>
+      <div><b style="background:#E07FA822;color:#E07FA8">수아</b><span id="meal2">—</span></div>
+    </div>
   </div>
 </div>
 
 <script>
-/* ══════════════════════════════════════════════
-   설정 — 이 블록만 고치시면 됩니다
-   ══════════════════════════════════════════════ */
+/* ══════════════════ 설정 ══════════════════ */
 const CONFIG = {
-  // 위경도 (기본값: 서울)
-  lat: 37.5665,
-  lon: 126.9780,
+  lat:37.5665, lon:126.9780,
+  schoolTime:'08:20',
 
-  // 등교 시각
-  schoolTime: '08:20',
+  /* 유튜브 썸네일용 — Google Cloud에서 YouTube Data API v3 키를 무료로 발급받아 넣으세요.
+     비워두면 썸네일 대신 그림 카드로 표시됩니다(기능은 그대로 동작합니다). */
+  ytKey:'',
 
-  // 급식 — NEIS 오픈API (open.neis.go.kr 에서 무료 발급)
-  neis: {
-    key: '',              // 발급받은 인증키
-    officeCode: 'B10',    // 서울시교육청. 경기 J10, 인천 E10
-    schoolCode: '',       // 학교 코드
-  },
+  neis:{ key:'', officeCode:'B10', schoolName:'흑석초등학교' },
+  daycare:{ name:'푸르미 어린이집', menu:{1:'',2:'',3:'',4:'',5:''} },
 
-  // 오늘 일정 — 요일별로 적어두면 해당 요일에만 뜹니다
-  // days: 0=일 1=월 … 6=토, 비워두면 매일
-  schedule: [
-    { time: '08:20', who: '승우', what: '등교', color: '#2E6FA8', days: [1,2,3,4,5] },
-    { time: '09:00', who: '수아', what: '유치원 등원', color: '#B5527A', days: [1,2,3,4,5] },
-    { time: '16:00', who: '승우', what: '수영', color: '#2E6FA8', days: [2,4] },
-    { time: '19:30', who: '가족', what: '영어 영상 15분', color: '#5C8A4E' },
+  /* ── 회전 주기 ── */
+  periodDays:2,          // 며칠마다 목록을 갈아끼울지
+
+  /* 승우 — 축(주제) 다섯 개를 3일마다 옮겨가고, 축 안에서도 채널이 밀려납니다.
+     번호는 '아이 영어 채널 색인' PDF 기준입니다. */
+  seungwoo:[
+    { axis:'세상 이야기', items:[
+      {n:'BBC Newsround',   q:'BBC Newsround latest',        m:'3–5분',  ic:'📰', ask:'What happened today?'},
+      {n:'Nat Geo Kids',    q:'Nat Geo Kids animals',        m:'3–8분',  ic:'🐘', ask:'Which animal was it?'},
+      {n:'Free School',     q:'Free School for kids history',m:'5–10분', ic:'🏛️', ask:'Where was it?'},
+      {n:'NBC News',        q:'Nightly News Kids Edition',   m:'10분',   ic:'🗞️', ask:'What was the news?'},
+      {n:'BBC Earth',       q:'BBC Earth kids animals',      m:'3–10분', ic:'🌍', ask:'Where does it live?'}]},
+    { axis:'과학', items:[
+      {n:'SciShow Kids',    q:'SciShow Kids dinosaurs',      m:'4–6분',  ic:'🦕', ask:'What did you learn?'},
+      {n:'Peekaboo Kidz',   q:'Peekaboo Kidz Dr Binocs',     m:'4–6분',  ic:'🔬', ask:'Why does it happen?'},
+      {n:'Operation Ouch!', q:'Operation Ouch body',         m:'5–15분', ic:'🩺', ask:'Which body part?'},
+      {n:'Crash Course Kids',q:'Crash Course Kids science',  m:'4–5분',  ic:'🧪', ask:'Can you explain it?'},
+      {n:'Nat Geo Kids',    q:'Nat Geo Kids ocean',          m:'3–8분',  ic:'🐠', ask:'What lives there?'}]},
+    { axis:'이야기', items:[
+      {n:'Storyline Online',q:'Storyline Online read aloud', m:'7–12분', ic:'📖', ask:'Who was the hero?'},
+      {n:'Brightly Storytime',q:'Brightly Storytime read aloud',m:'5–8분',ic:'📚', ask:'How did it end?'},
+      {n:'Charlie and Lola',q:'Charlie and Lola full episode',m:'11분',  ic:'👫', ask:'What did Lola want?'},
+      {n:'Octonauts',       q:'Octonauts sea creatures',     m:'11분',   ic:'🐙', ask:'Which creature?'},
+      {n:'Bluey',           q:'Bluey official clips',        m:'7분',    ic:'🐶', ask:'What game did they play?'}]},
+    { axis:'글자와 수', items:[
+      {n:'Alphablocks',     q:'Alphablocks full episodes',   m:'5분',    ic:'🔤', ask:'What sound was it?'},
+      {n:'Numberblocks',    q:'Numberblocks full episodes',  m:'5분',    ic:'🔢', ask:'What number?'},
+      {n:'Jack Hartmann Kids Music',q:'Jack Hartmann phonics song',m:'3–5분',ic:'🎤', ask:'Can you say it?'},
+      {n:'Math Antics',     q:'Math Antics basic math',      m:'8–12분', ic:'➗', ask:'What did you solve?'},
+      {n:'Preschool Prep Company',q:'Preschool Prep sight words',m:'5–10분',ic:'🔡', ask:'Can you read it?'}]},
+    { axis:'재미', items:[
+      {n:'Horrible Histories',q:'Horrible Histories songs',  m:'3–8분',  ic:'🏰', ask:'Was it funny?'},
+      {n:'Wow English TV',  q:'Steve and Maggie English',    m:'10–20분',ic:'🐦', ask:'What did Steve do?'},
+      {n:'Art for Kids Hub',q:'Art for Kids Hub easy drawing',m:'8–15분',ic:'🎨', ask:'What did you draw?'},
+      {n:'Premier League',  q:'Premier League highlights',   m:'3–10분', ic:'⚽', ask:'Who scored?'},
+      {n:'Cosmic Kids Yoga',q:'Cosmic Kids Yoga adventure',  m:'10–20분',ic:'🧘', ask:'Was it hard?'}]},
   ],
 
-  // D-day
-  dday: [
-    { label: '방학 시작', date: '2026-12-24' },
+  /* 수아 — 3일마다 하나씩 넘어가고, 두 번째 카드는 자동으로 '지난번 것'이 됩니다.
+     반복이 이 나이의 학습이라 일부러 남겨둡니다. */
+  sua:[
+    {n:'Super Simple Songs',  q:'Super Simple Songs',            m:'2–3분',  ic:'🎵', ask:'같이 불러볼까?'},
+    {n:'Alphablocks',         q:'Alphablocks full episodes',     m:'5분',    ic:'🔤', ask:'무슨 소리였어?'},
+    {n:'Peppa Pig',           q:'Peppa Pig official full episodes',m:'5분',  ic:'🐷', ask:'페파가 뭐 했어?'},
+    {n:'Numberblocks',        q:'Numberblocks full episodes',    m:'5분',    ic:'🔢', ask:'몇 번이었어?'},
+    {n:'Hey Duggee',          q:'Hey Duggee full episodes',      m:'7분',    ic:'🐻', ask:'더기가 뭐 했어?'},
+    {n:'Art for Kids Hub',    q:'Art for Kids Hub easy drawing', m:'8–15분', ic:'🎨', ask:'뭐 그렸어?'},
+    {n:'Maple Leaf Learning', q:'Maple Leaf Learning songs',     m:'2–4분',  ic:'🍁', ask:'따라 해볼까?'},
+    {n:'Sarah & Duck',        q:'Sarah and Duck full episodes',  m:'7분',    ic:'🦆', ask:'오리가 어디 갔어?'},
+    {n:'Bluey',               q:'Bluey official clips',          m:'7분',    ic:'🐶', ask:'블루이가 뭐 했어?'},
+    {n:'The Singing Walrus',  q:'The Singing Walrus songs',      m:'3–5분',  ic:'🎺', ask:'무슨 노래였어?'},
+    {n:'Dream English Kids',  q:'Dream English Kids songs',      m:'2–4분',  ic:'🎶', ask:'같이 해볼까?'},
   ],
 
-  // 시세 — 값은 아래 fetchQuotes()에서 채웁니다
-  tickers: [
-    { name: '코스피',   symbol: 'KOSPI' },
-    { name: '삼성전자', symbol: '005930' },
-    { name: 'AVGO',     symbol: 'AVGO' },
-    { name: '원/달러',  symbol: 'USDKRW' },
-  ],
-
-  // 하단 오늘의 표현
-  phrases: [
-    { en: "It's chilly this morning.", ko: '오늘 아침 쌀쌀하네' },
-    { en: 'Did you sleep well?', ko: '잘 잤어?' },
-    { en: 'Time to get going.', ko: '이제 나갈 시간이야' },
-    { en: 'What are you excited about today?', ko: '오늘 뭐가 제일 기대돼?' },
-    { en: 'Grab your backpack.', ko: '가방 챙겨' },
-  ],
+  words:{ sun:{i:'☀️',e:'SUNNY',k:'맑아요'}, cloud:{i:'☁️',e:'CLOUDY',k:'흐려요'},
+          rain:{i:'🌧️',e:'RAINY',k:'비가 와요'}, snow:{i:'❄️',e:'SNOWY',k:'눈이 와요'},
+          cold:{i:'🧣',e:'COLD',k:'추워요'}, hot:{i:'🥵',e:'HOT',k:'더워요'} },
 };
 
-/* ── 화면 맞춤 ── */
-function fit() {
-  const s = Math.min(innerWidth / 1920, innerHeight / 1080);
-  const b = document.getElementById('board');
-  b.style.transform = `scale(${s})`;
-  document.body.style.width = 1920 * s + 'px';
+const D=['일','월','화','수','목','금','토'];
+const today=()=>{const d=new Date();return `${d.getFullYear()}${d.getMonth()+1}${d.getDate()}`;};
+
+function fit(){ const s=Math.min(innerWidth/1920,innerHeight/1080);
+  document.getElementById('board').style.transform=`scale(${s})`; }
+addEventListener('resize',fit); fit();
+
+/* ══════════════════ 시계 ══════════════════ */
+let LAST_DAY=new Date().getDate();
+function tick(){
+  const d=new Date();
+  document.getElementById('clock').textContent=
+    `${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`;
+  document.getElementById('date').textContent=`${d.getMonth()+1}월 ${d.getDate()}일 ${D[d.getDay()]}요일`;
+  const [h,m]=CONFIG.schoolTime.split(':').map(Number);
+  const t=new Date(d); t.setHours(h,m,0,0);
+  const el=document.getElementById('cd');
+  if(d.getDay()===0||d.getDay()===6) el.textContent='';
+  else if(t-d>0) el.textContent=`등교까지 ${Math.floor((t-d)/60000)}분`;
+  else el.textContent='';
+
+  /* 화면을 밤새 켜두면 날짜가 바뀌어도 카드가 그대로 남습니다. 여기서 갈아끼웁니다. */
+  if(d.getDate()!==LAST_DAY){ LAST_DAY=d.getDate(); render(); wx(); meal(); }
 }
-addEventListener('resize', fit); fit();
+setInterval(tick,10000); tick();
 
-/* ── 시계 · 카운트다운 ── */
-const DAYS = ['일','월','화','수','목','금','토'];
-function tick() {
-  const d = new Date();
-  const hh = String(d.getHours()).padStart(2,'0');
-  const mm = String(d.getMinutes()).padStart(2,'0');
-  document.getElementById('clock').innerHTML =
-    `${hh}:${mm}<span class="sec">${String(d.getSeconds()).padStart(2,'0')}</span>`;
-  document.getElementById('date').textContent =
-    `${d.getMonth()+1}월 ${d.getDate()}일 ${DAYS[d.getDay()]}요일`;
-
-  const [sh, sm] = CONFIG.schoolTime.split(':').map(Number);
-  const target = new Date(d); target.setHours(sh, sm, 0, 0);
-  const diff = target - d;
-  const cd = document.getElementById('countdown');
-  const note = document.getElementById('depnote');
-  if (d.getDay() === 0 || d.getDay() === 6) {
-    cd.textContent = '주말';
-    note.textContent = '오늘은 쉬는 날';
-  } else if (diff > 0) {
-    const m = Math.floor(diff / 60000), s = Math.floor(diff % 60000 / 1000);
-    cd.textContent = `${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
-    note.textContent = m < 15 ? '서둘러야 합니다' : `${CONFIG.schoolTime} 출발`;
-  } else {
-    cd.textContent = '출발함';
-    note.textContent = `${CONFIG.schoolTime} 지남`;
-  }
-
-  if (CONFIG.dday.length) {
-    const t = CONFIG.dday[0];
-    const days = Math.ceil((new Date(t.date) - d) / 86400000);
-    document.getElementById('dday').textContent = days >= 0 ? `${t.label} D-${days}` : '';
-  }
-}
-setInterval(tick, 1000); tick();
-
-/* ── 일정 ── */
-function renderSchedule() {
-  const dow = new Date().getDay();
-  const rows = CONFIG.schedule.filter(s => !s.days || s.days.includes(dow))
-                              .sort((a,b) => a.time.localeCompare(b.time));
-  const el = document.getElementById('sched');
-  if (!rows.length) { el.innerHTML = '<div class="sched-empty">오늘은 정해진 일정이 없습니다</div>'; return; }
-  el.innerHTML = rows.map(s => `
-    <div class="sched-row">
-      <div class="sched-t">${s.time}</div>
-      <div class="sched-who" style="background:${s.color}22;color:${s.color}">${s.who}</div>
-      <div class="sched-what">${s.what}</div>
-    </div>`).join('');
-}
-renderSchedule();
-
-/* ── 오늘의 표현 ── */
-(function () {
-  const i = new Date().getDate() % CONFIG.phrases.length;
-  const p = CONFIG.phrases[i];
-  document.getElementById('phrase').innerHTML = `<b>${p.en}</b><i>${p.ko}</i>`;
+/* ══════════════════ 썸네일 ══════════════════ */
+/* 어제 이전의 캐시는 지웁니다. 안 지우면 localStorage에 계속 쌓입니다. */
+(function purge(){
+  try{
+    const keep=`yt:${today()}:`;
+    for(let i=localStorage.length-1;i>=0;i--){
+      const k=localStorage.key(i);
+      if(k && k.indexOf('yt:')===0 && k.indexOf(keep)!==0) localStorage.removeItem(k);
+    }
+  }catch(e){}
 })();
 
-/* ── 날씨 · Open-Meteo (인증키 불필요) ── */
-const WX = {0:'맑음',1:'대체로 맑음',2:'구름 조금',3:'흐림',45:'안개',48:'짙은 안개',
-  51:'이슬비',53:'이슬비',55:'이슬비',61:'비',63:'비',65:'강한 비',
-  71:'눈',73:'눈',75:'많은 눈',80:'소나기',81:'소나기',82:'강한 소나기',
+/* 채널명 대조. 부분일치는 'Bluey'가 'Blueyy Cartoons'에 걸리므로 쓰지 않고,
+   기대한 이름으로 시작하되 그 뒤가 글자·숫자가 아닌 경우만 인정합니다.
+   완벽하지 않습니다. 확실하게 하려면 설정에 채널 ID(chId)를 넣으세요. */
+function chMatch(expect,title){
+  const e=(expect||'').toLowerCase().trim();
+  const t=(title||'').toLowerCase().trim();
+  if(t===e) return true;
+  if(t.indexOf(e)!==0) return false;
+  const nxt=t.charAt(e.length);
+  return !/[a-z0-9]/.test(nxt);
+}
+
+/* 유튜브 검색 결과의 실제 영상 썸네일을 가져옵니다. 하루 한 번만 조회하고 캐시합니다.
+   검색은 아무 영상이나 돌려줄 수 있으므로, 채널이 맞을 때만 씁니다.
+   아이가 보는 화면이라 재업로드 채널로 넘어가는 것을 막는 장치입니다. */
+async function thumbFor(q,expect,chId){
+  if(!CONFIG.ytKey) return null;
+  const ck=`yt:${today()}:${q}`;
+  try{ const c=localStorage.getItem(ck); if(c) return JSON.parse(c); }catch(e){}
+  try{
+    const r=await fetch('https://www.googleapis.com/youtube/v3/search'+
+      `?part=snippet&type=video&maxResults=5&safeSearch=strict&relevanceLanguage=en`+
+      (chId?`&channelId=${encodeURIComponent(chId)}`:'')+
+      `&q=${encodeURIComponent(q)}&key=${CONFIG.ytKey}`);
+    const j=await r.json();
+    if(!j.items||!j.items.length) return null;
+    const hit = chId ? j.items[0]
+              : j.items.filter(function(it){ return chMatch(expect,it.snippet.channelTitle); })[0];
+    if(!hit) return null;                       // 기대한 채널이 아니면 쓰지 않습니다
+    const out={ img:hit.snippet.thumbnails.high.url, id:hit.id.videoId,
+                ch:hit.snippet.channelTitle };
+    try{ localStorage.setItem(ck,JSON.stringify(out)); }catch(e){}
+    return out;
+  }catch(e){ return null; }
+}
+
+function cardHTML(it,opt){
+  opt=opt||{};
+  const link=`https://www.youtube.com/results?search_query=${encodeURIComponent(it.q)}`;
+  return `<a class="c" tabindex="0" target="_blank" rel="noopener" href="${link}"
+      data-q="${encodeURIComponent(it.q)}" data-ch="${encodeURIComponent(it.n)}"
+      data-cid="${encodeURIComponent(it.chId||'')}">
+    <div class="thumb"><div class="fb">${it.ic}</div>
+      ${opt.again?'<div class="again">또 보기</div>':''}
+      <div class="lbl" style="color:${opt.color}">${opt.tag||''}</div></div>
+    <div class="body">
+      <div class="nm">${it.n}</div>
+      <div class="mt">${it.m}</div>
+      <div class="qz">보고 나서 · ${it.ask}</div>
+    </div></a>`;
+}
+
+async function paintThumbs(){
+  const cards=[].slice.call(document.querySelectorAll('.c'));
+  for(let i=0;i<cards.length;i++){
+    const c=cards[i];
+    const t=await thumbFor(decodeURIComponent(c.dataset.q),
+                           decodeURIComponent(c.dataset.ch),
+                           decodeURIComponent(c.dataset.cid||''));
+    if(!t) continue;
+    const box=c.querySelector('.thumb');
+    const img=new Image();
+    img.onload=function(){ const fb=box.querySelector('.fb'); if(fb) fb.parentNode.removeChild(fb);
+      box.insertBefore(img,box.firstChild); };
+    img.onerror=function(){};          /* 실패하면 그림 카드가 그대로 남습니다 */
+    img.alt=''; img.src=t.img;
+    c.href=`https://www.youtube.com/watch?v=${t.id}`;
+  }
+}
+
+/* ══════════════════ 렌더 ══════════════════ */
+/* ══════════════════ 회전 ══════════════════
+   날짜만으로 어떤 목록을 보여줄지 결정합니다. 서버도 갱신도 필요 없고,
+   어느 기기에서 열어도 같은 화면이 나옵니다. */
+function slotNow(){
+  const d=new Date();
+  const days=Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/86400000);
+  return Math.floor(days/CONFIG.periodDays);
+}
+function daysLeft(){
+  const d=new Date();
+  const days=Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/86400000);
+  return CONFIG.periodDays-(days%CONFIG.periodDays);
+}
+const mod=(a,b)=>((a%b)+b)%b;
+
+function render(){
+  const s=slotNow();
+
+  /* 승우 — 축이 3일마다 넘어가고, 축을 한 바퀴 돌면 그 안의 채널도 밀려납니다 */
+  const axes=CONFIG.seungwoo;
+  const ax=axes[mod(s,axes.length)];
+  const cycle=Math.floor(s/axes.length);
+  const pool=ax.items;
+  const picks=[];
+  for(let i=0;i<4;i++) picks.push(pool[mod(cycle+i,pool.length)]);
+
+  document.getElementById('axisS').textContent=ax.axis;
+  document.getElementById('rowS').innerHTML=
+    picks.map(it=>cardHTML(it,{color:'#4A93D9',tag:'승우'})).join('');
+
+  /* 수아 — 이번 것과 지난번 것 */
+  const P=CONFIG.sua;
+  const a1=P[mod(s,P.length)], a2=P[mod(s-1,P.length)];
+  document.getElementById('axisA').textContent=`${daysLeft()}일 뒤 새 목록`;
+  document.getElementById('rowA').innerHTML=
+    cardHTML(a1,{color:'#E07FA8',tag:'이번'})+
+    cardHTML(a2,{color:'#6FB463',tag:'지난번',again:true});
+
+  const f=document.querySelector('.c'); if(f) f.focus();
+  paintThumbs();
+}
+render();
+
+/* ══════════════════ 날씨 · 오늘의 단어 ══════════════════ */
+const WX={0:'맑음',1:'대체로 맑음',2:'구름 조금',3:'흐림',45:'안개',48:'짙은 안개',51:'이슬비',53:'이슬비',
+  55:'이슬비',61:'비',63:'비',65:'강한 비',71:'눈',73:'눈',75:'많은 눈',80:'소나기',81:'소나기',82:'강한 소나기',
   95:'뇌우',96:'뇌우',99:'뇌우'};
+function wordKey(c,lo,hi){
+  if([71,73,75].includes(c)) return 'snow';
+  if([51,53,55,61,63,65,80,81,82,95,96,99].includes(c)) return 'rain';
+  if(lo<=0) return 'cold'; if(hi>=30) return 'hot';
+  if([0,1].includes(c)) return 'sun'; return 'cloud';
+}
+async function wx(){
+  try{
+    const r=await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${CONFIG.lat}&longitude=${CONFIG.lon}`+
+      `&current=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max`+
+      `&timezone=Asia%2FSeoul&forecast_days=1`);
+    const d=await r.json();
+    const lo=d.daily.temperature_2m_min[0], hi=d.daily.temperature_2m_max[0], c=d.current.weather_code;
+    let s=`<b>${Math.round(d.current.temperature_2m)}°</b> ${WX[c]||''} · ${Math.round(lo)}° / ${Math.round(hi)}°`;
+    if(d.daily.precipitation_probability_max[0]>=50) s+=' · 우산 챙기세요';
+    else if(lo<=0) s+=' · 패딩 챙기세요';
+    document.getElementById('wxline').innerHTML=s;
+    const w=CONFIG.words[wordKey(c,lo,hi)];
+    document.getElementById('wI').textContent=w.i;
+    document.getElementById('wE').textContent=w.e;
+    document.getElementById('wK').textContent=w.k;
+  }catch(e){ document.getElementById('wxline').textContent=''; }
+}
+wx(); setInterval(wx,15*60*1000);
 
-async function fetchWeather() {
-  const u = `https://api.open-meteo.com/v1/forecast?latitude=${CONFIG.lat}&longitude=${CONFIG.lon}`
-    + `&current=temperature_2m,weather_code&hourly=temperature_2m,precipitation_probability`
-    + `&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max`
-    + `&timezone=Asia%2FSeoul&forecast_days=1`;
-  try {
-    const r = await fetch(u);
-    const d = await r.json();
-    document.getElementById('wxTemp').textContent = Math.round(d.current.temperature_2m) + '°';
-    document.getElementById('wxDesc').textContent = WX[d.current.weather_code] || '—';
-    document.getElementById('wxRange').textContent =
-      `${Math.round(d.daily.temperature_2m_min[0])}° / ${Math.round(d.daily.temperature_2m_max[0])}°`;
+/* ══════════════════ 급식 ══════════════════ */
+let SCHOOL_CODE=null;
+const kv=()=>CONFIG.neis.key?`KEY=${CONFIG.neis.key}&`:'';
+async function resolveSchool(){
+  if(SCHOOL_CODE) return SCHOOL_CODE;
+  const {officeCode,schoolName}=CONFIG.neis;
+  const r=await fetch(`https://open.neis.go.kr/hub/schoolInfo?${kv()}Type=json&pIndex=1&pSize=5`+
+    `&ATPT_OFCDC_SC_CODE=${officeCode}&SCHUL_NM=${encodeURIComponent(schoolName)}`);
+  const j=await r.json();
+  SCHOOL_CODE=j.schoolInfo[1].row[0].SD_SCHUL_CODE;
+  return SCHOOL_CODE;
+}
+async function meal(){
+  const dow=new Date().getDay(), weekend=(dow===0||dow===6);
+  const m2=document.getElementById('meal2');
+  const el=document.getElementById('meal');
 
-    const nowH = new Date().getHours();
-    let html = '';
-    for (let i = 0; i < 5; i++) {
-      const h = nowH + i * 3;
-      if (h > 23) break;
-      html += `<div class="wx-h"><div class="h">${h}시</div>
-        <div class="t">${Math.round(d.hourly.temperature_2m[h])}°</div>
-        <div class="p">${d.hourly.precipitation_probability[h]}%</div></div>`;
-    }
-    document.getElementById('wxHours').innerHTML = html;
+  if(weekend){ m2.textContent='주말'; el.textContent='주말'; return; }
 
-    const pop = d.daily.precipitation_probability_max[0];
-    const lo = d.daily.temperature_2m_min[0];
-    const a = document.getElementById('wxAlert');
-    if (pop >= 50) { a.textContent = '우산 챙기세요'; a.style.display = 'block'; }
-    else if (lo <= 0) { a.textContent = '패딩과 장갑 챙기세요'; a.style.display = 'block'; }
-  } catch (e) {
-    document.getElementById('wxDesc').textContent = '날씨 연결 안 됨';
-    document.getElementById('wxHours').innerHTML = '<div class="wx-h dim">네트워크를 확인하세요</div>';
+  const dm=CONFIG.daycare.menu[dow];
+  m2.textContent = dm ? dm.split(',').map(s=>s.trim()).filter(Boolean).join(' · ') : '식단 미입력';
+
+  try{
+    const code=await resolveSchool();
+    const d=new Date();
+    const ymd=`${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}`;
+    const r=await fetch(`https://open.neis.go.kr/hub/mealServiceDietInfo?${kv()}Type=json`+
+      `&ATPT_OFCDC_SC_CODE=${CONFIG.neis.officeCode}&SD_SCHUL_CODE=${code}&MLSV_YMD=${ymd}`);
+    const j=await r.json();
+    el.textContent=j.mealServiceDietInfo[1].row[0].DDISH_NM
+      .replace(/<br\/?>/g,'|').replace(/\([^)]*\)/g,'').split('|')
+      .map(s=>s.trim()).filter(Boolean).join(' · ');
+  }catch(e){
+    el.textContent = SCHOOL_CODE ? '급식 정보 없음' : '학교를 찾지 못했습니다';
   }
 }
-fetchWeather(); setInterval(fetchWeather, 15 * 60 * 1000);
-
-/* ── 급식 · NEIS 오픈API ── */
-async function fetchMeal() {
-  const el = document.getElementById('meal');
-  const { key, officeCode, schoolCode } = CONFIG.neis;
-  if (!key || !schoolCode) { el.innerHTML = '<span class="dim">인증키와 학교 코드를 설정하세요</span>'; return; }
-  const d = new Date();
-  const ymd = `${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}`;
-  const u = `https://open.neis.go.kr/hub/mealServiceDietInfo?KEY=${key}&Type=json`
-    + `&ATPT_OFCDC_SC_CODE=${officeCode}&SD_SCHUL_CODE=${schoolCode}&MLSV_YMD=${ymd}`;
-  try {
-    const r = await fetch(u);
-    const j = await r.json();
-    const raw = j.mealServiceDietInfo[1].row[0].DDISH_NM;
-    const items = raw.replace(/<br\/?>/g, '|').replace(/\([^)]*\)/g, '').split('|')
-                     .map(s => s.trim()).filter(Boolean);
-    el.innerHTML = items.join('<span>·</span>');
-  } catch (e) {
-    el.innerHTML = '<span class="dim">오늘 급식 정보가 없습니다</span>';
-  }
-}
-fetchMeal(); setInterval(fetchMeal, 60 * 60 * 1000);
-
-/* ── 시세 ──
-   브라우저에서 직접 증권 API를 부르면 CORS에 막힙니다.
-   서버(오라클 무료 인스턴스 등)에 아래 형태로 JSON을 올려두고 주소만 바꾸세요.
-   [{ "name":"코스피", "value":"2,845.12", "change":"+0.82%" }, ...]           */
-const QUOTES_URL = '';
-
-async function fetchQuotes() {
-  const el = document.getElementById('ticks');
-  if (!QUOTES_URL) {
-    el.innerHTML = CONFIG.tickers.map(t => `
-      <div class="tick"><div class="tick-name">${t.name}</div>
-      <div class="tick-val dim">—</div><div class="tick-chg dim">미연결</div></div>`).join('');
-    return;
-  }
-  try {
-    const r = await fetch(QUOTES_URL);
-    const rows = await r.json();
-    el.innerHTML = rows.map(t => `
-      <div class="tick"><div class="tick-name">${t.name}</div>
-      <div class="tick-val">${t.value}</div>
-      <div class="tick-chg ${t.change.startsWith('-') ? 'down' : 'up'}">${t.change}</div></div>`).join('');
-  } catch (e) {
-    el.innerHTML = '<div class="tick"><div class="tick-name dim">시세를 불러오지 못했습니다</div></div>';
-  }
-}
-fetchQuotes(); setInterval(fetchQuotes, 5 * 60 * 1000);
-
-/* ── 갱신 표시 ── */
-setInterval(() => {
-  const d = new Date();
-  document.getElementById('stat').textContent =
-    `갱신 ${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`;
-}, 60000);
+meal(); setInterval(meal,60*60*1000);
 </script>
 </body>
 </html>
