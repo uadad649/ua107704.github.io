@@ -1,0 +1,41 @@
+# 어른용 화면(adult.html)에 쓸 방송사 최신 영상 목록을 한 시간마다 갱신합니다.
+# Actions 탭에서 'Run workflow'를 누르면 바로 한 번 돌릴 수도 있습니다.
+name: adult-feed
+
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: adult-feed
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 최신 영상 받기
+        run: python scripts/adult_feed.py
+
+      - name: 바뀐 게 있으면 저장
+        run: |
+          if git diff --quiet -- adult-feed.json && git ls-files --error-unmatch adult-feed.json >/dev/null 2>&1; then
+            echo "변경 없음"; exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add adult-feed.json
+          git commit -m "adult-feed 갱신"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push
