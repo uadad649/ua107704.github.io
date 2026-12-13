@@ -1,0 +1,189 @@
+{
+ "updated": "2026-12-13T12:00:30+00:00",
+ "broadcasters": [
+  {
+   "key": "KBS",
+   "channels": [
+    {
+     "kind": "뉴스",
+     "name": "KBS News",
+     "id": "UCcQTRi69dsVYHN3exePtZ1A",
+     "lives": [
+      {
+       "id": "nam1WsU3b6c",
+       "title": "[🔴LIVE] 뉴스9 : 여 “위헌·위법 반복…탄핵 불가피”·야 “민주화운동 세력이 시국선언 대상 전락”…헌재, 내일 첫 전체 회의 - 12월 13일(일) / KBS"
+      },
+      {
+       "id": "2msPoLvwt9M",
+       "title": "[🔴이슈] \"나토 대신 바로 친다\" 악에 받친 폴란드...푸틴 도발에 유럽 '불바다' 일촉즉발/2026년 12월 13일(일)/KBS"
+      },
+      {
+       "id": "NyR68Ycyxgk",
+       "title": "[🔴이슈] 부모·형제 환자라면 암 발병 위험 2배 이상…'같은 암'만 조심하면 된다? '가족력'의 경고/2026년 12월 13일(일)/KBS"
+      },
+      {
+       "id": "JV4vij5yO0o",
+       "title": "[🔴이슈] 엔화 박살나자 지옥 재현된 일본 근황/번화가마다 절규...벼랑 끝 특단의 조치/2026년 12월 13일(일)/KBS"
+      },
+      {
+       "id": "rnmYbkinh_Q",
+       "title": "[🔴현장] \"조희대 탄핵? 이게 나라냐\"…오세훈 1인 시위·주진우 서명운동/2026년 12월 13일(일)/KBS"
+      },
+      {
+       "id": "V3OWJ9rlCCw",
+       "title": "[🔴이슈] 밤부터 강원 산지 강한 눈…멜로망스도 반한 설국/2026년 12월 13일(일)/KBS"
+      }
+     ]
+    },
+    {
+     "kind": "예능",
+     "name": "KBS Entertain",
+     "id": "UCK1sVuXaDvJeNwl9noN5nOA",
+     "lives": []
+    },
+    {
+     "kind": "예능",
+     "name": "KBS 깔깔티비",
+     "id": "UC271vX3c3kYZsgpz7-zPBoA",
+     "lives": [
+      {
+       "id": "P8QordVAUyU",
+       "title": "[🔴LIVE]  깔깔티비 💫1박2일💫 화질UP 🔥24시간 무한 스트리밍🔥 ㅣ KBS방송"
+      }
+     ]
+    },
+    {
+     "kind": "드라마",
+     "name": "KBS Drama",
+     "id": "UChpjIaEgwtDZtmWEkzFulSA",
+     "lives": [
+      {
+       "id": "Cvuip6DvACs",
+       "title": "[🔴LIVE] KBS드라마 🔥24시간 무한 스트리밍🔥황금빛 내 인생 - 넝쿨당 - 왕가네식구들-한다다-신사와아가씨 #드라마  KBS방송"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "MBC",
+   "channels": [
+    {
+     "kind": "뉴스",
+     "name": "MBCNEWS",
+     "id": "UCF4Wxdo3inmxP-Y59wXDsFw",
+     "lives": [
+      {
+       "id": "w_N0Ykw6DMo",
+       "title": "與 \"조희대 헌법위반\" 野 \"서명운동 돌입\", 첫 회의 앞둔 헌재..'탄핵 여론전' 격돌 - [핫이슈PLAY] MBC뉴스 2026년 12월 13일"
+      },
+      {
+       "id": "PrR5rE_Gjq8",
+       "title": "이 대통령 \"허위사실 선동 엄벌해야\"…26분 뒤 한준호 \"허위사실 유포 책임 물을 것\"‥임명 강행하나 - [LIVE] MBC 뉴스데스크 & 스트레이트 2026년 12월 13일"
+      },
+      {
+       "id": "At0Lt2woZwQ",
+       "title": "'하아..이럴수가' 12월 열사병..日도 이상징후 속출..\"하루 129건 경보\" 거대 회오리·극한폭우 美도시 쑥대밭 - [핫이슈PLAY] MBC뉴스 2026년 12월 13일"
+      },
+      {
+       "id": "fauD1qJO2LA",
+       "title": "\"한준호 행안부 장관 임명 촉구\" 민주당 일부 의원들 기자회견 - [현장PLAY] MBC뉴스 2026년 12월 13일"
+      },
+      {
+       "id": "tpdCHHx2xIA",
+       "title": "이 대통령, 서울 공항 출발..13~19일 미주 순방..G20 정상회의·페루 정상회담 - [현장PLAY] MBC뉴스 2026년 12월 13일"
+      },
+      {
+       "id": "dAKMhSaitlo",
+       "title": "범여권 5당, 조희대 대법원장 탄핵소추 관련 공동 기자간담회 _ [끝까지LIVE] MBC 중계방송 2026년 12월 13일"
+      }
+     ]
+    },
+    {
+     "kind": "예능",
+     "name": "MBCentertainment",
+     "id": "UCiBr0bK06imaMbLc8sAEz0A",
+     "lives": []
+    },
+    {
+     "kind": "드라마",
+     "name": "MBCdrama",
+     "id": "UCBAEVMr0li9YYF8IwZHfusw",
+     "lives": []
+    }
+   ]
+  },
+  {
+   "key": "SBS",
+   "channels": [
+    {
+     "kind": "뉴스",
+     "name": "SBS 뉴스",
+     "id": "UCkinYTS9IHqOEwR1Sze2JTw",
+     "lives": [
+      {
+       "id": "pNjZ8wPkNQc",
+       "title": "[🔴LIVE] \"한준호 행안부 장관 임명 요청\".. 민주당 의원들 기자회견 생중계/ SBS 실시간 라이브"
+      },
+      {
+       "id": "E33XqzUiwRI",
+       "title": "[🔴LIVE] '조희대 탄핵소추' 국민의힘 기자회견 생중계 / SBS 실시간 라이브"
+      },
+      {
+       "id": "5um8ppVUWwY",
+       "title": "[🔴LIVE] '조희대 탄핵소추' 범여권 5당 공동 기자간담회 생중계 / SBS 실시간 라이브"
+      },
+      {
+       "id": "VliNYfcSVmI",
+       "title": "[🔴이슈] \"40대는 하지 마라\".. 영포티에 긁혔다면 보세요 / SBS 실시간 라이브"
+      },
+      {
+       "id": "iYheDKK4G4Q",
+       "title": "[🔴이슈] 관광비자로 '가짜 난민' 신청.. 외국인 범죄자 놀이터 된 한국 / SBS 실시간 라이브"
+      }
+     ]
+    },
+    {
+     "kind": "예능",
+     "name": "SBS Entertainment",
+     "id": "UCmjNKt6kITwaZTqvWuaSPLg",
+     "lives": []
+    },
+    {
+     "kind": "방송",
+     "name": "SBS",
+     "id": "UCcOYEm78CpaZQvPE6LtoSeA",
+     "lives": []
+    }
+   ]
+  },
+  {
+   "key": "JTBC",
+   "channels": [
+    {
+     "kind": "뉴스",
+     "name": "JTBC News",
+     "id": "UCsU-I-vHLiaMfV_ceaYz5rQ",
+     "lives": []
+    },
+    {
+     "kind": "예능",
+     "name": "JTBC Entertainment",
+     "id": "UCFL1sCAksD6_7JIZwwHcwjQ",
+     "lives": []
+    },
+    {
+     "kind": "드라마",
+     "name": "JTBC Drama",
+     "id": "UCkbJc8jMcTXwhtmN5VMwfXg",
+     "lives": [
+      {
+       "id": "LK3CXlk4qVo",
+       "title": "🔴ON AIR | 본격 수다 블록버스터 '멜로가 체질' 24시간 스트리밍 | 천우희X안재홍X전여빈X손석구X한지은"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
