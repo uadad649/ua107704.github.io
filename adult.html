@@ -3,24 +3,26 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=1920, initial-scale=1">
-<title>오늘의 방송</title>
+<title>실시간 방송</title>
 <style>
   :root{--bg:#0E1118;--panel:#161B24;--rule:#242B39;
-    --text:#E9ECF3;--muted:#7B879C;--dim:#454F66;--amber:#F0B429}
+    --text:#E9ECF3;--muted:#7B879C;--dim:#454F66;--amber:#F0B429;--red:#E5484D}
   *{margin:0;padding:0;box-sizing:border-box}
   html,body{width:100%;height:100%;overflow:hidden;background:var(--bg);color:var(--text);
     font-family:'Samsung One','Noto Sans KR','Apple SD Gothic Neo',sans-serif;-webkit-font-smoothing:antialiased}
-  .board{width:1920px;height:1080px;transform-origin:top left;padding:26px 40px 22px;display:flex;flex-direction:column}
+  .board{width:1920px;height:1080px;transform-origin:top left;padding:26px 40px 22px;
+    display:flex;flex-direction:column;position:relative}
 
   /* 상단 띠 — 아이용 화면과 같습니다 */
   .bar{display:flex;align-items:baseline;padding-bottom:13px;border-bottom:2px solid var(--rule)}
   .clock{font-size:40px;font-weight:300;letter-spacing:-1px;font-variant-numeric:tabular-nums;line-height:1;margin-right:20px}
   .date{font-size:19px;color:var(--muted);margin-right:20px}
+  .onair{font-size:19px;color:var(--red);font-weight:700}
   .wxline{margin-left:auto;font-size:19px;color:var(--muted)}
   .wxline b{color:var(--text);font-weight:500;margin:0 4px}
   .upd{font-size:15px;color:var(--dim);margin-left:22px}
 
-  /* 방송사 한 줄 = 이름 칸 + 카드 여섯 장.
+  /* 방송사 한 줄 = 이름 칸 + 실시간 방송 카드(최대 여섯 장).
      gap과 aspect-ratio는 구형 Tizen 브라우저에서 무시되므로 쓰지 않습니다 */
   .line{display:flex;margin-top:14px;min-height:0}
   .tag{width:104px;margin-right:14px;flex-shrink:0;padding-top:6px}
@@ -28,9 +30,9 @@
   .tag .s{font-size:15px;color:var(--muted);margin-top:10px;line-height:1.55}
   .row{display:flex;flex:1;min-width:0}
   .row>.c+.c{margin-left:14px}
-  .c{flex:1;display:flex;flex-direction:column;text-decoration:none;color:inherit;
+  .c{flex:0 0 275px;width:275px;height:226px;display:flex;flex-direction:column;text-decoration:none;color:inherit;
     background:var(--panel);border:3px solid var(--rule);border-radius:10px;overflow:hidden;
-    outline:none;transition:border-color .12s,transform .12s;min-width:0}
+    outline:none;transition:border-color .12s,transform .12s;cursor:pointer}
   .c:hover,.c:focus{border-color:var(--amber);transform:translateY(-3px)}
   .c:focus{box-shadow:0 0 0 5px rgba(240,180,41,.3)}
   .thumb{width:100%;height:130px;background:#222A38;position:relative;overflow:hidden;flex-shrink:0}
@@ -38,55 +40,63 @@
   .thumb .fb{position:absolute;left:0;top:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;font-size:52px}
   .thumb .lbl{position:absolute;left:0;bottom:0;background:rgba(14,17,24,.85);
     padding:4px 10px;font-size:13px;font-weight:700;letter-spacing:.5px;border-top-right-radius:6px}
-  .thumb .new{position:absolute;right:8px;top:8px;background:var(--amber);color:#0E1118;
-    font-size:12px;font-weight:800;padding:3px 9px;border-radius:20px}
+  .live{position:absolute;right:8px;top:8px;background:var(--red);color:#fff;
+    font-size:12px;font-weight:800;padding:3px 9px;border-radius:4px;letter-spacing:.5px}
   .body{padding:9px 12px 10px;display:flex;flex-direction:column;flex:1;min-width:0}
   .nm{font-size:18px;font-weight:700;letter-spacing:-.4px;line-height:1.3;
     display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;max-height:47px}
   .mt{font-size:14px;color:var(--muted);margin-top:auto;padding-top:5px;
     white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .empty .nm{color:var(--muted)}
+  .none{padding:8px 0 30px 6px;font-size:19px;color:var(--dim)}
+
+  /* 화면 안 재생기 — 유튜브로 넘어가지 않고 여기서 바로 틉니다 */
+  #player{display:none;position:absolute;left:0;top:0;width:1920px;height:1080px;background:#000;outline:none}
+  #player.on{display:block}
+  #yt,#player iframe{position:absolute;left:0;top:0;width:1920px;height:1080px;border:0}
+  .osd{position:absolute;left:0;right:0;top:0;padding:28px 44px 60px;
+    background:linear-gradient(rgba(0,0,0,.78),rgba(0,0,0,0));transition:opacity .4s;pointer-events:none}
+  .osd.off{opacity:0}
+  .osd .t{font-size:30px;font-weight:700;letter-spacing:-.5px}
+  .osd .t i{font-style:normal;background:var(--red);color:#fff;font-size:15px;font-weight:800;
+    padding:3px 9px;border-radius:4px;margin-right:12px;vertical-align:4px}
+  .osd .h{font-size:17px;color:#B9C1D0;margin-top:10px}
+  .msg{display:none;position:absolute;left:0;top:0;right:0;bottom:0;align-items:center;justify-content:center;
+    flex-direction:column;font-size:28px;color:#E9ECF3;text-align:center;line-height:1.6;pointer-events:none}
+  .msg.on{display:flex}
+  .msg small{font-size:18px;color:#8A94A8}
 </style>
+<script src="https://www.youtube.com/iframe_api" async></script>
 </head>
 <body>
 <div class="board" id="board">
   <div class="bar">
     <div class="clock" id="clock">--:--</div>
     <div class="date" id="date">—</div>
+    <div class="onair" id="onair"></div>
     <div class="wxline" id="wxline">—</div>
     <div class="upd" id="upd"></div>
   </div>
   <div id="lines"></div>
+
+  <div id="player" tabindex="-1">
+    <div id="yt"></div>
+    <div class="msg" id="msg"></div>
+    <div class="osd" id="osd"><div class="t" id="osdT"></div><div class="h" id="osdH"></div></div>
+  </div>
 </div>
 
 <script>
 /* ══════════════════ 설정 ══════════════════ */
 const CONFIG = {
   lat:37.5665, lon:126.9780,
-  perRow:6,            // 방송사마다 보여줄 카드 수
-  newHours:6,          // 이 시간 안에 올라온 영상에 NEW 표시
-  /* 줄 순서와 색. 채널 목록 자체는 scripts/adult_feed.py에 있습니다. */
+  perRow:6,
+  /* 줄 순서와 색. 어느 채널을 볼지는 scripts/adult_live.py에 있습니다. */
   rows:[
     {key:'KBS',  color:'#4A93D9'},
     {key:'MBC',  color:'#F0B429'},
     {key:'SBS',  color:'#6FB463'},
     {key:'JTBC', color:'#E07FA8'},
   ],
-  /* adult-feed.json이 아직 없을 때(처음 올린 직후) 보여줄 채널 바로가기 */
-  fallback:{
-    KBS:[{kind:'예능',name:'KBS Entertain',id:'UCK1sVuXaDvJeNwl9noN5nOA'},
-         {kind:'드라마',name:'KBS Drama',id:'UChpjIaEgwtDZtmWEkzFulSA'},
-         {kind:'뉴스',name:'KBS News',id:'UCcQTRi69dsVYHN3exePtZ1A'}],
-    MBC:[{kind:'예능',name:'MBCentertainment',handle:'MBCentertainment'},
-         {kind:'드라마',name:'MBCdrama',handle:'MBCdrama'},
-         {kind:'뉴스',name:'MBCNEWS',id:'UCF4Wxdo3inmxP-Y59wXDsFw'}],
-    SBS:[{kind:'예능',name:'SBS Entertainment',id:'UCmjNKt6kITwaZTqvWuaSPLg'},
-         {kind:'하이라이트',name:'SBS',handle:'sbsnow'},
-         {kind:'뉴스',name:'SBS 뉴스',id:'UCkinYTS9IHqOEwR1Sze2JTw'}],
-    JTBC:[{kind:'예능',name:'JTBC Entertainment',id:'UCFL1sCAksD6_7JIZwwHcwjQ'},
-          {kind:'드라마',name:'JTBC Drama',handle:'jtbcdrama'},
-          {kind:'뉴스',name:'JTBC News',handle:'jtbc_news'}],
-  },
 };
 
 const D=['일','월','화','수','목','금','토'];
@@ -98,15 +108,6 @@ function fit(){ const s=Math.min(innerWidth/1920,innerHeight/1080);
 addEventListener('resize',fit); fit();
 
 /* ══════════════════ 시계 ══════════════════ */
-function tick(){
-  const d=new Date();
-  $('clock').textContent=`${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`;
-  $('date').textContent=`${d.getMonth()+1}월 ${d.getDate()}일 ${D[d.getDay()]}요일`;
-  if(FEED) $('upd').textContent=`영상 ${ago(FEED.updated)} 갱신`;
-}
-setInterval(tick,10000);
-
-/* ══════════════════ 카드 ══════════════════ */
 function ago(iso){
   const t=Date.parse(iso); if(isNaN(t)) return '';
   const m=Math.max(0,Math.floor((Date.now()-t)/60000));
@@ -114,46 +115,21 @@ function ago(iso){
   if(m<1440) return `${Math.floor(m/60)}시간 전`;
   return `${Math.floor(m/1440)}일 전`;
 }
-
-/* 방송사 안에서 예능·드라마·뉴스가 고루 섞이도록 채널마다 돌아가며 한 편씩 뽑고,
-   뽑힌 것들을 최신순으로 늘어놓습니다. 뉴스가 줄을 다 차지하지 않게 하려는 것입니다. */
-function pick(channels,n){
-  const q=channels.map(c=>(c.items||[]).slice()
-    .sort((a,b)=>Date.parse(b.published)-Date.parse(a.published))
-    .map(it=>({it:it,ch:c})));
-  const out=[]; let more=true;
-  while(out.length<n && more){
-    more=false;
-    for(let i=0;i<q.length && out.length<n;i++){
-      if(q[i].length){ out.push(q[i].shift()); more=true; }
-    }
-  }
-  return out.sort((a,b)=>Date.parse(b.it.published)-Date.parse(a.it.published));
+function tick(){
+  const d=new Date();
+  $('clock').textContent=`${String(d.getHours()).padStart(2,'0')}:${String(d.getMinutes()).padStart(2,'0')}`;
+  $('date').textContent=`${d.getMonth()+1}월 ${d.getDate()}일 ${D[d.getDay()]}요일`;
+  if(FEED && FEED.updated) $('upd').textContent=`목록 ${ago(FEED.updated)} 바뀜`;
 }
+setInterval(tick,10000);
 
-function videoCard(p,color){
-  const it=p.it, fresh=(Date.now()-Date.parse(it.published))<CONFIG.newHours*3600000;
-  return `<a class="c" tabindex="0" target="_blank" rel="noopener"
-      href="https://www.youtube.com/watch?v=${encodeURIComponent(it.id)}">
-    <div class="thumb"><div class="fb">📺</div>
-      <img alt="" data-v="${encodeURIComponent(it.id)}"
-        src="https://i.ytimg.com/vi/${encodeURIComponent(it.id)}/maxresdefault.jpg"
-        onload="thumbOk(this)" onerror="thumbDown(this)">
-      ${fresh?'<div class="new">NEW</div>':''}
-      <div class="lbl" style="color:${color}">${esc(p.ch.kind)}</div></div>
-    <div class="body">
-      <div class="nm">${esc(it.title)}</div>
-      <div class="mt">${esc(p.ch.name)} · ${ago(it.published)}</div>
-    </div></a>`;
-}
-
-/* 썸네일은 고화질(1280×720)부터 시도하고, 없으면 중간 화질(480×360)로 내려갑니다.
-   고화질이 없는 영상에 유튜브는 오류 대신 120×90짜리 회색 그림을 돌려주기도 해서,
-   그림 너비로도 한 번 더 확인합니다. */
-const THUMB_STEPS=['maxresdefault','hqdefault'];
+/* ══════════════════ 썸네일 ══════════════════
+   실시간 방송용 고화질 → 중간 화질 → 일반 썸네일 순으로 시도합니다.
+   없는 화질에 유튜브는 120×90짜리 회색 그림을 주기도 해서 너비로도 거릅니다. */
+const THUMB_STEPS=['maxresdefault_live','hqdefault_live','hqdefault'];
 function thumbDown(img){
   const step=(+img.getAttribute('data-s')||0)+1;
-  if(step>=THUMB_STEPS.length){ img.style.display='none'; return; }   // 📺 그림이 남습니다
+  if(step>=THUMB_STEPS.length){ img.style.display='none'; return; }
   img.setAttribute('data-s',step);
   img.src=`https://i.ytimg.com/vi/${img.getAttribute('data-v')}/${THUMB_STEPS[step]}.jpg`;
 }
@@ -162,56 +138,148 @@ function thumbOk(img){
   const f=img.previousElementSibling; if(f) f.style.display='none';
 }
 
-function channelCard(ch,color){
-  const url = ch.id ? `https://www.youtube.com/channel/${encodeURIComponent(ch.id)}/videos`
-                    : `https://www.youtube.com/@${encodeURIComponent(ch.handle)}/videos`;
-  return `<a class="c empty" tabindex="0" target="_blank" rel="noopener" href="${url}">
-    <div class="thumb"><div class="fb">📺</div>
-      <div class="lbl" style="color:${color}">${esc(ch.kind)}</div></div>
+/* ══════════════════ 목록 ══════════════════ */
+let FEED=null, LIST=[];
+
+function card(x,i){
+  const v=encodeURIComponent(x.id);
+  return `<div class="c" tabindex="0" data-i="${i}" onclick="play(${i})">
+    <div class="thumb"><div class="fb">📡</div>
+      <img alt="" data-v="${v}" src="https://i.ytimg.com/vi/${v}/${THUMB_STEPS[0]}.jpg"
+        onload="thumbOk(this)" onerror="thumbDown(this)">
+      <div class="live">● LIVE</div>
+      <div class="lbl" style="color:${x.color}">${esc(x.kind)}</div></div>
     <div class="body">
-      <div class="nm">${esc(ch.name)} 채널에서 최신 영상 보기</div>
-      <div class="mt">목록을 받아오는 중입니다</div>
-    </div></a>`;
+      <div class="nm">${esc(x.title)}</div>
+      <div class="mt">${esc(x.ch)}</div>
+    </div></div>`;
 }
 
-/* ══════════════════ 렌더 ══════════════════ */
-let FEED=null;
 function render(){
-  /* 다시 그려도 리모컨 초점이 있던 자리를 지킵니다 */
   const pos=where(document.activeElement);
-
   const byKey={};
   if(FEED && FEED.broadcasters) FEED.broadcasters.forEach(b=>{ byKey[b.key]=b; });
 
-  $('lines').innerHTML=CONFIG.rows.map(r=>{
-    const b=byKey[r.key];
-    const chans=(b&&b.channels)||[];
-    const picks=pick(chans,CONFIG.perRow);
-    const kinds=(chans.length?chans:CONFIG.fallback[r.key]).map(c=>esc(c.kind)).join('<br>');
-    let cards;
-    if(picks.length) cards=picks.map(p=>videoCard(p,r.color)).join('');
-    else cards=CONFIG.fallback[r.key].map(c=>channelCard(c,r.color)).join('');
+  LIST=[];
+  const html=CONFIG.rows.map(r=>{
+    const chans=(byKey[r.key]&&byKey[r.key].channels)||[];
+    const seen={}, mine=[];
+    chans.forEach(c=>(c.lives||[]).forEach(l=>{
+      if(seen[l.id]||mine.length>=CONFIG.perRow) return;
+      seen[l.id]=1;
+      mine.push({id:l.id,title:l.title,kind:c.kind,ch:c.name,color:r.color,bk:r.key});
+    }));
+    const cards=mine.map(x=>{ LIST.push(x); return card(x,LIST.length-1); }).join('');
     return `<div class="line">
-      <div class="tag"><div class="k" style="color:${r.color}">${r.key}</div><div class="s">${kinds}</div></div>
-      <div class="row">${cards}</div></div>`;
+      <div class="tag"><div class="k" style="color:${r.color}">${r.key}</div>
+        <div class="s">${mine.length?`${mine.length}개 방송 중`:''}</div></div>
+      <div class="row">${cards||`<div class="none">${FEED?'지금 실시간 방송이 없어요':'목록을 불러오는 중입니다'}</div>`}</div></div>`;
   }).join('');
+  $('lines').innerHTML=html;
+  $('onair').textContent=LIST.length?`● ${LIST.length}개 생방송`:'';
 
-  focusAt(pos?pos[0]:0, pos?pos[1]:0);
+  if(!isOpen()) focusAt(pos?pos[0]:0, pos?pos[1]:0);
   tick();
 }
 
 async function load(){
   try{
-    const r=await fetch('adult-feed.json?t='+Date.now(),{cache:'no-store'});
-    if(r.ok){ FEED=await r.json(); }
+    const r=await fetch('adult-live.json?t='+Date.now(),{cache:'no-store'});
+    if(r.ok) FEED=await r.json();
+    else if(r.status===404) FEED={broadcasters:[]};
   }catch(e){}
   render();
 }
-load(); setInterval(load,30*60*1000);
+load(); setInterval(load,10*60*1000);
 
-/* ══════════════════ 리모컨 방향키 ══════════════════ */
+/* ══════════════════ 재생기 ══════════════════ */
+let PLAYER=null, CUR=-1, MUTED=false, osdTimer=null, autoTimer=null;
+const isOpen=()=>$('player').className.indexOf('on')>=0;
+
+function osd(extra){
+  const x=LIST[CUR]; if(!x) return;
+  $('osdT').innerHTML=`<i>LIVE</i>${esc(x.bk)} · ${esc(x.title)}`;
+  $('osdH').textContent=extra || '◀ ▶ 다른 방송   ·   뒤로 가기: 목록으로';
+  $('osd').className='osd';
+  clearTimeout(osdTimer);
+  osdTimer=setTimeout(()=>{ $('osd').className='osd off'; },4000);
+}
+function msg(html){ $('msg').innerHTML=html||''; $('msg').className=html?'msg on':'msg'; }
+
+function embedURL(id){
+  return `https://www.youtube.com/embed/${encodeURIComponent(id)}?autoplay=1&playsinline=1&rel=0`+
+         `&modestbranding=1&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;
+}
+
+function play(i){
+  if(!LIST.length) return;
+  CUR=((i%LIST.length)+LIST.length)%LIST.length;
+  const x=LIST[CUR];
+  msg(''); MUTED=false;
+
+  if(!isOpen()){
+    $('player').className='on';
+    try{ history.pushState({play:1},'','#play'); }catch(e){}
+  }
+
+  if(PLAYER && PLAYER.loadVideoById){            // 이미 켜져 있으면 영상만 바꿉니다
+    PLAYER.loadVideoById(x.id);
+    checkAutoplay();
+  }else if(window.YT && YT.Player){
+    PLAYER=new YT.Player('yt',{width:1920,height:1080,videoId:x.id,
+      playerVars:{autoplay:1,playsinline:1,rel:0,modestbranding:1,origin:location.origin},
+      events:{
+        onReady:e=>{ try{ e.target.playVideo(); }catch(_){} checkAutoplay(); },
+        onError:e=>{
+          const blocked=(e.data===101||e.data===150);
+          msg(`${blocked?'이 방송은 방송사가 여기서 재생하지 못하게 막아 두었어요':'지금은 이 방송을 재생할 수 없어요'}
+               <small>◀ ▶ 다른 방송 · 뒤로 가기: 목록으로</small>`);
+        },
+        onStateChange:e=>{ if(e.data===1) msg(''); }
+      }});
+  }else{
+    /* 유튜브 재생기 도구를 못 불러온 경우: 그냥 자동재생 주소로 띄웁니다 */
+    $('yt').innerHTML=`<iframe src="${embedURL(x.id)}" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>`;
+  }
+  osd();
+  keepFocus();
+}
+
+/* 소리 켠 채 자동재생이 막히는 기기가 있어, 2.5초 뒤에도 안 나오면 소리를 끄고 틉니다 */
+function checkAutoplay(){
+  clearTimeout(autoTimer);
+  autoTimer=setTimeout(()=>{
+    if(!PLAYER || !PLAYER.getPlayerState) return;
+    const s=PLAYER.getPlayerState();
+    if(s!==1 && s!==3){
+      try{ PLAYER.mute(); PLAYER.playVideo(); MUTED=true; }catch(e){}
+      osd('🔇 소리가 꺼진 채로 시작했어요 · 확인 버튼을 누르면 소리가 켜져요');
+    }
+  },2500);
+}
+
+function closePlayer(fromBack){
+  if(!isOpen()) return;
+  clearTimeout(autoTimer);
+  try{ if(PLAYER && PLAYER.destroy) PLAYER.destroy(); }catch(e){}
+  PLAYER=null;
+  $('player').innerHTML='<div id="yt"></div><div class="msg" id="msg"></div>'+
+    '<div class="osd off" id="osd"><div class="t" id="osdT"></div><div class="h" id="osdH"></div></div>';
+  $('player').className='';
+  if(!fromBack && location.hash==='#play'){ try{ history.back(); }catch(e){} }
+  const c=document.querySelector(`.c[data-i="${CUR}"]`)||document.querySelector('.c');
+  if(c) c.focus();
+}
+/* TV 리모컨의 '뒤로' 버튼은 브라우저 뒤로 가기로 들어옵니다 */
+addEventListener('popstate',()=>{ if(isOpen()) closePlayer(true); });
+
+/* 유튜브 화면이 리모컨 입력을 가져가지 않도록 초점을 이 페이지에 붙잡아 둡니다 */
+function keepFocus(){ setTimeout(()=>{ if(isOpen()){ try{ window.focus(); }catch(e){} $('player').focus(); } },300); }
+addEventListener('blur',()=>{ if(isOpen()) keepFocus(); });
+
+/* ══════════════════ 리모컨 ══════════════════ */
 function grid(){ return [].slice.call(document.querySelectorAll('.row'))
-  .map(r=>[].slice.call(r.querySelectorAll('.c'))); }
+  .map(r=>[].slice.call(r.querySelectorAll('.c'))).filter(r=>r.length); }
 function where(el){
   const g=grid();
   for(let i=0;i<g.length;i++){ const j=g[i].indexOf(el); if(j>=0) return [i,j]; }
@@ -220,15 +288,30 @@ function where(el){
 function focusAt(i,j){
   const g=grid(); if(!g.length) return;
   i=Math.max(0,Math.min(g.length-1,i));
-  const row=g[i]; if(!row.length) return;
+  const row=g[i];
   row[Math.max(0,Math.min(row.length-1,j))].focus();
 }
+const KEY={ArrowLeft:'L',37:'L',ArrowRight:'R',39:'R',ArrowUp:'U',38:'U',ArrowDown:'D',40:'D',
+  Enter:'OK',13:'OK',Escape:'BACK',27:'BACK',Backspace:'BACK',8:'BACK',XF86Back:'BACK',10009:'BACK'};
 addEventListener('keydown',function(e){
-  const k=e.key||e.keyCode;
-  const dir={ArrowLeft:[0,-1],37:[0,-1],ArrowRight:[0,1],39:[0,1],
-             ArrowUp:[-1,0],38:[-1,0],ArrowDown:[1,0],40:[1,0]}[k];
-  if(!dir) return;
+  const k=KEY[e.key]||KEY[e.keyCode]; if(!k) return;
+  if(isOpen()){
+    e.preventDefault();
+    if(k==='BACK') closePlayer(false);
+    else if(k==='L') play(CUR-1);
+    else if(k==='R') play(CUR+1);
+    else if(k==='OK' && MUTED && PLAYER){ try{ PLAYER.unMute(); PLAYER.setVolume(100); }catch(_){} MUTED=false; osd('🔊 소리를 켰어요'); }
+    else osd();
+    return;
+  }
+  if(k==='OK'){
+    const c=document.activeElement;
+    if(c && c.className.indexOf('c')===0 && c.hasAttribute('data-i')){ e.preventDefault(); play(+c.getAttribute('data-i')); }
+    return;
+  }
+  if(k==='BACK') return;
   e.preventDefault();
+  const dir={L:[0,-1],R:[0,1],U:[-1,0],D:[1,0]}[k];
   const p=where(document.activeElement)||[0,-dir[1]];
   focusAt(p[0]+dir[0],p[1]+dir[1]);
 });
