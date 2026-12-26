@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:56:11+00:00",
+ "updated": "2026-12-26T02:17:19+00:00",
  "broadcasters": [
   {
    "key": "KBS",
@@ -10,16 +10,12 @@
      "id": "UCcQTRi69dsVYHN3exePtZ1A",
      "lives": [
       {
-       "id": "entc3vsb7lk",
-       "title": "[🔴이슈] 흥남철수작전의 기적 '김치1호', \"크리스마스가 즐겁지 않아요\"/2026년 12월 26일(토)/KBS"
-      },
-      {
-       "id": "tGjGaXhUOUA",
-       "title": "[🔴LIVE] 뉴스광장 : 올겨울 최강 한파…서해안·제주 폭설 - 12월 26일(토) / KBS"
+       "id": "w1Wdc9VCCtQ",
+       "title": "[🔴이슈] \"추워서 못 씻어\" LNG 부족 유럽 '절규'...'푸틴 돈줄' 끊으려다 세계 경제 파탄행/2026년 12월 26일(토)/KBS"
       },
       {
        "id": "wjidoNQumi0",
-       "title": "[🔴LIVE] 뉴스광장 : 올겨울 최강 한파…서해안·제주 폭설 - 12월 26일(토) / KBS"
+       "title": "[🔴LIVE] 멈추지 않는다! KBS 뉴스24"
       },
       {
        "id": "dSQJe7AP6RU",
@@ -27,11 +23,7 @@
       },
       {
        "id": "Conjeyaa5Ew",
-       "title": "[🔴LIVE] 올겨울 첫 한파특보, 호남 서해안·제주에 최대 30cm 폭설…이 시각 CCTV/2026년 12월 25일(금)/KBS"
-      },
-      {
-       "id": "8qUz6VmV5ok",
-       "title": "[🔴이슈] 은행도 못 믿는다 \"현금이 살길\" 숫자로 찍힌 돈은 사이버 머니?/2026년 12월 25일(금)/KBS"
+       "title": "[🔴LIVE] 주말 최강 한파 기승⋯제주 폭설 20cm이상 눈⋯이 시각 CCTV/2026년 12월 26일(토)/KBS"
       }
      ]
     },
@@ -86,14 +78,6 @@
        "title": "장흥 주택 화재로 3남매 숨져..성탄절의 비극..화재 잇따라 - [핫이슈PLAY] MBC뉴스 2026년 12월 25일"
       },
       {
-       "id": "nTpGNty1DLI",
-       "title": "\"국민 평안·화합 기원\"..이재명 대통령 부부 성탄 미사·예배 - [현장PLAY] MBC뉴스 2026년 12월 25일"
-      },
-      {
-       "id": "rBBPJtbBbJE",
-       "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹 86만명 정보 유출 추정\" - [MBC뉴스속보] MBC뉴스 2026년 12월 25일"
-      },
-      {
        "id": "q9bM12ucTIY",
        "title": "[ON AIR] 1위 뉴스채널, 24시간 최신 MBC뉴스"
       }
@@ -122,20 +106,16 @@
      "id": "UCkinYTS9IHqOEwR1Sze2JTw",
      "lives": [
       {
-       "id": "LBkD7HvaoJ0",
-       "title": "[LIVE] SBS 모닝와이드 12/26(토)"
+       "id": "TZBYAUIA5cw",
+       "title": "[🔴LIVE] 올겨울 최강 한파 덮쳤다.. 서해안 폭설 최대 20cm '비상' / SBS 실시간 라이브"
       },
       {
-       "id": "i1T9ocd6dNs",
-       "title": "[🔴이슈] \"선 넘었다!\" 한국은행 총재도 몰랐다는데?..가족과 생이별 앞두고 '폭발' / SBS 실시간 라이브"
+       "id": "DQ00Ycf5AZ0",
+       "title": "[🔴이슈] 2026년 한 해 동안 수고 많으셨습니다. / SBS 실시간 라이브"
       },
       {
-       "id": "ZRUSRX6JJIU",
-       "title": "[🔴LIVE] 오늘 오후부터 호남·서해안 폭설 CCTV..내일 아침 체감온도 영하 20도 / SBS 실시간 라이브"
-      },
-      {
-       "id": "girwY-exW4k",
-       "title": "[🔴LIVE] \"대법원장 탄핵 규탄\" 장동혁 국민의힘 대표 기자회견 / SBS 실시간 라이브"
+       "id": "A_-kyqWj7Pc",
+       "title": "[🔴이슈] \"AI '딸깍' 안 하면 바보 아냐? ㅋㅋ\".. 부정행위 모자라 병원 진단서 조작까지 / SBS 실시간 라이브"
       }
      ]
     },
@@ -162,24 +142,20 @@
      "id": "UCsU-I-vHLiaMfV_ceaYz5rQ",
      "lives": [
       {
+       "id": "QIkk-KqsvHw",
+       "title": "[LIVE] \"로봇도 안돼!!\" 청담 아파트 되는 게 뭘까…라이더들 결국 / JTBC News"
+      },
+      {
+       "id": "lUCygHAfmT8",
+       "title": "[LIVE] 코딩학원 사라지고 AI학원 온다?…조선미 교수가 말하는 AI 시대의 아이 키우기 / JTBC News"
+      },
+      {
+       "id": "lW6cTn0V1V8",
+       "title": "[LIVE] \"삼권분립\" 외친 대학생들..'내란 때 조용했던 대법원장' 묻자 / JTBC News"
+      },
+      {
        "id": "xIk6-7rmLSc",
        "title": "[LIVE] '성공은 옛말' 낙후된 산단, 매물 쏟아지고 줄줄이 폐업...널린 게 메물인데 \"안 팔려요\" / JTBC News"
-      },
-      {
-       "id": "65ICsL_owgA",
-       "title": "[LIVE] [단독] 똑같은 현수막인데...\"허용\" 몇 달 뒤 \"떼라\"...'오락가락' 잣대에 현장 혼선 / JTBC News"
-      },
-      {
-       "id": "No2VJpfvc6Y",
-       "title": "[LIVE] \"책임 물을 때\" 청년·정치권 마주앉나...30여개 대학도 총회 예고 / JTBC News"
-      },
-      {
-       "id": "fq41XLM4o90",
-       "title": "[LIVE] 성탄절 낮 '어린 3남매' 앗아간 화재...\"인사하던 모습 선한데\" 마을 침통 / JTBC News"
-      },
-      {
-       "id": "EsJ3Qvk50qU",
-       "title": "[LIVE] 체감 영하 20도까지 뚝 떨어졌다...'추워도 성탄절' 13만명 뜨거운 명동 / JTBC News"
       }
      ]
     },
