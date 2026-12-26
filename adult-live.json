@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:17:19+00:00",
+ "updated": "2026-12-26T08:54:54+00:00",
  "broadcasters": [
   {
    "key": "KBS",
@@ -10,20 +10,28 @@
      "id": "UCcQTRi69dsVYHN3exePtZ1A",
      "lives": [
       {
+       "id": "4uApmZFI-qw",
+       "title": "[🔴이슈] 성탄 휴전 벌써 끝, 미사일 '쾅', 러시아, 1시간만에 키이우 공격/2026년 12월 26일(토)/KBS"
+      },
+      {
+       "id": "zjcUH0FJvSw",
+       "title": "[🔴LIVE] 국힘, 대법원장 탄핵 기각 촉구/기자회견 생중계/2026년 12월 26일(토)/KBS"
+      },
+      {
+       "id": "o3El__ocbbE",
+       "title": "[🔴LIVE] 한동훈 제2차 시국선언 만민공동회 생중계/2026년 12월 26일(토)/KBS"
+      },
+      {
+       "id": "Ygp54Ho5TU8",
+       "title": "[🔴LIVE] 주말 최강 한파 기승⋯제주 폭설 20cm이상 눈⋯이 시각 CCTV/2026년 12월 26일(토)/KBS"
+      },
+      {
+       "id": "zYWue9Q1HDc",
+       "title": "[🔴이슈] 강풍에 대설경보까지 무더기 결항/제주 공항…차츰 운항 재개/2026년 12월 26일(토)/KBS"
+      },
+      {
        "id": "w1Wdc9VCCtQ",
        "title": "[🔴이슈] \"추워서 못 씻어\" LNG 부족 유럽 '절규'...'푸틴 돈줄' 끊으려다 세계 경제 파탄행/2026년 12월 26일(토)/KBS"
-      },
-      {
-       "id": "wjidoNQumi0",
-       "title": "[🔴LIVE] 멈추지 않는다! KBS 뉴스24"
-      },
-      {
-       "id": "dSQJe7AP6RU",
-       "title": "[🔴이슈] 한반도 \"북극한파 강림\" 서해안 '눈폭탄' 미 대륙 '악마의 엘니뇨'…성탄절 초토화/2026년 12월 26일(토)/KBS"
-      },
-      {
-       "id": "Conjeyaa5Ew",
-       "title": "[🔴LIVE] 주말 최강 한파 기승⋯제주 폭설 20cm이상 눈⋯이 시각 CCTV/2026년 12월 26일(토)/KBS"
       }
      ]
     },
@@ -66,16 +74,12 @@
      "id": "UCF4Wxdo3inmxP-Y59wXDsFw",
      "lives": [
       {
+       "id": "VN8rmcKluTs",
+       "title": "'세 남매 참변' 주택 화재 합동 감식... 곳곳에서 잇따른 '성탄절 비극' - [핫이슈PLAY] MBC뉴스 2026년 12월 26일"
+      },
+      {
        "id": "WxDgaaCroc4",
        "title": "성탄연휴 美 덮친 초강력 폭풍 \"하늘길 마비\" 비상사태..한반도 상공 '영하 40도 찬공기' 최강 한파 - [핫이슈PLAY] MBC뉴스 2026년 12월 26일"
-      },
-      {
-       "id": "25TmzBD7iGE",
-       "title": "미·중 '무역 휴전' 6개월 연장 합의..반도체법·희토류 '기싸움'은 여전 - [핫이슈PLAY] MBC뉴스 2026년 12월 25일"
-      },
-      {
-       "id": "cZIPjCyXc5s",
-       "title": "장흥 주택 화재로 3남매 숨져..성탄절의 비극..화재 잇따라 - [핫이슈PLAY] MBC뉴스 2026년 12월 25일"
       },
       {
        "id": "q9bM12ucTIY",
@@ -106,8 +110,12 @@
      "id": "UCkinYTS9IHqOEwR1Sze2JTw",
      "lives": [
       {
-       "id": "TZBYAUIA5cw",
+       "id": "C-wEVY-CxqI",
        "title": "[🔴LIVE] 올겨울 최강 한파 덮쳤다.. 서해안 폭설 최대 20cm '비상' / SBS 실시간 라이브"
+      },
+      {
+       "id": "RvY3r2x8r1E",
+       "title": "[🔴LIVE]\"응답하라 이재명\"..제2차 '시국선언 만민공동회' / SBS 실시간 라이브"
       },
       {
        "id": "DQ00Ycf5AZ0",
@@ -142,20 +150,24 @@
      "id": "UCsU-I-vHLiaMfV_ceaYz5rQ",
      "lives": [
       {
-       "id": "QIkk-KqsvHw",
-       "title": "[LIVE] \"로봇도 안돼!!\" 청담 아파트 되는 게 뭘까…라이더들 결국 / JTBC News"
+       "id": "LG_CergiVfI",
+       "title": "[LIVE/JTBC 뉴스] 잠시 뒤 뉴스룸 (18:20~ ) - (26.12.26)"
       },
       {
-       "id": "lUCygHAfmT8",
-       "title": "[LIVE] 코딩학원 사라지고 AI학원 온다?…조선미 교수가 말하는 AI 시대의 아이 키우기 / JTBC News"
+       "id": "ow8tDHrEcl4",
+       "title": "[LIVE] '대법원장 탄핵 반대' 국민의힘 장동혁 기흥역 시국선언 / JTBC News"
       },
       {
-       "id": "lW6cTn0V1V8",
-       "title": "[LIVE] \"삼권분립\" 외친 대학생들..'내란 때 조용했던 대법원장' 묻자 / JTBC News"
+       "id": "HOEc1r3hCH0",
+       "title": "[LIVE] 한동훈 무소속 의원 참석...'조희대 대법원장 탄핵 반대' 시국선언 만민공동회 / JTBC News"
       },
       {
-       "id": "xIk6-7rmLSc",
-       "title": "[LIVE] '성공은 옛말' 낙후된 산단, 매물 쏟아지고 줄줄이 폐업...널린 게 메물인데 \"안 팔려요\" / JTBC News"
+       "id": "FsokeUN1cY0",
+       "title": "[LIVE] 한국은행 노조, 세종 이전 확정에 \"이제 전쟁…정부와 전면전\" / JTBC News"
+      },
+      {
+       "id": "ZKsE1VQUrmg",
+       "title": "[LIVE] 이 대통령 \"핵추진잠수함 이미 건조절차 시작...미국서 핵연료 도입 협의 중\" / JTBC News"
       }
      ]
     },
