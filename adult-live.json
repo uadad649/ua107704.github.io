@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:09:13+00:00",
+ "updated": "2026-12-27T02:44:02+00:00",
  "broadcasters": [
   {
    "key": "KBS",
@@ -12,10 +12,6 @@
       {
        "id": "E9sBpYNh6OU",
        "title": "[🔴이슈] 日 고물가에 절규…파격 감세 카드  시행도 전에 식품 가격 인상?/2026년 12월 27일(일)/KBS"
-      },
-      {
-       "id": "hh-NIxV-qGE",
-       "title": "[🔴이슈] 백두산에서 스키를 '부아앙'/주애 또 활강…스키타러 북한?/2026년 12월 27일(일)/KBS"
       },
       {
        "id": "3fx7Ystfe00",
@@ -122,12 +118,12 @@
      "id": "UCkinYTS9IHqOEwR1Sze2JTw",
      "lives": [
       {
-       "id": "d9Xh7OwHCds",
-       "title": "[🔴이슈] 고깃집 대신 사무실..고물가에 송년회도 '부담' / SBS 실시간 라이브"
+       "id": "bTRpC0Apcws",
+       "title": "[🔴LIVE] 올겨울 최강 한파 덮쳤다.. 서해안 폭설 최대 20cm '비상' / SBS 실시간 라이브"
       },
       {
-       "id": "C-wEVY-CxqI",
-       "title": "[🔴LIVE] 올겨울 최강 한파 덮쳤다.. 서해안 폭설 최대 20cm '비상' / SBS 실시간 라이브"
+       "id": "JO0m5V6JFvg",
+       "title": "[🔴이슈] 스페이스 X, 인류 최초 로켓 '더블캐치' 성공...완전 재사용 길 열렸다 / SBS 실시간 라이브"
       }
      ]
     },
@@ -154,20 +150,16 @@
      "id": "UCsU-I-vHLiaMfV_ceaYz5rQ",
      "lives": [
       {
-       "id": "BPDsuuea6tw",
-       "title": "[LIVE] '26일 0시' 되자마자 펑…성탄 끝나자 휴전도 깨졌다  / JTBC News"
+       "id": "dhSH8cJ4rHo",
+       "title": "[LIVE] 노재헌·노소영 남매 버티자 '기소 포기'…중수청에 넘긴다 / JTBC News"
       },
       {
-       "id": "DyjPYhwNyy0",
-       "title": "[LIVE] \"춘천 되고 세종 왜 안 되나\"…'4년 전 국힘 공약' 꺼내 반문 / JTBC News"
+       "id": "BesFTZ00T5M",
+       "title": "[LIVE] 동국대 학생총회 '조희대 탄핵 규탄' 가결…한파 뚫고 1700명 모여 / JTBC News"
       },
       {
-       "id": "dCnogvCqsxc",
-       "title": "[LIVE] '특검 불기소' 내세운 조희대…국회 측 \"본인 조사도 안 했다\" / JTBC News"
-      },
-      {
-       "id": "CXK01zOGTsg",
-       "title": "[LIVE] 따뜻한 겨울 지나 기습 한파…'슈퍼 엘리뇨' 다음에 온 건 / JTBC News"
+       "id": "nyBZmPp_5A8",
+       "title": "[LIVE] '1년에 10억' 비위 의혹 겨냥한 소추단…\"파면 사유 충분\" / JTBC News"
       }
      ]
     },
