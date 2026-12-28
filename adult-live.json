@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:07:28+00:00",
+ "updated": "2026-12-28T01:29:20+00:00",
  "broadcasters": [
   {
    "key": "KBS",
@@ -10,28 +10,28 @@
      "id": "UCcQTRi69dsVYHN3exePtZ1A",
      "lives": [
       {
-       "id": "4QhEPqVSDU4",
-       "title": "[🔴LIVE] 뉴스광장 : 밤사이 수도권 많은 눈…강원·경기 대설특보 - 12월 28일(월) / KBS"
+       "id": "quE3dhCTG7I",
+       "title": "[🔴LIVE] 진보개혁4당 기자회견/현장 생중계/2026년 12월 28일(월)/KBS"
+      },
+      {
+       "id": "4eckeM4hElk",
+       "title": "[🔴LIVE] 눈 폭탄에 사건사고 속출/위험천만 빙판길…이 시각 CCTV/2026년 12월 28일(월)/KBS"
+      },
+      {
+       "id": "QjsiynWhbuU",
+       "title": "[🔴이슈] 현기차가 어쩌다가…쏘렌토도 안 팔려/테슬라의 위협적인 선전…발등에 불/2026년 12월 28일(월)/KBS"
+      },
+      {
+       "id": "5pKuD0C_tSc",
+       "title": "[🔴이슈] 쿠바 앞바다 12km '초대형 군함' 포착/美 특수작전 '임박 신호'…\"사생결단\"/2026년 12월 28일(월)/KBS"
       },
       {
        "id": "FJ_6nfEOGLM",
-       "title": "[🔴LIVE] 뉴스광장 : 밤사이 수도권 많은 눈…강원·경기 대설특보 - 12월 28일(월) / KBS"
-      },
-      {
-       "id": "3R1YB-8NYyY",
-       "title": "[🔴현장] 중고생도 \"국회 앞으로\" 교복행진/2026년 12월 28일(월)/KBS"
+       "title": "[🔴LIVE] 멈추지 않는다! KBS 뉴스24"
       },
       {
        "id": "3DUQp0UFqTA",
        "title": "[🔴이슈] 하얗게 '순삭'된 日 열도 근황 \"눈폭탄에 홋카이도 공항 마비\"/2026년 12월 27일(일)/KBS"
-      },
-      {
-       "id": "bZQoCIIHLPs",
-       "title": "[🔴이슈] \"저금리 끝, 갱신 코앞\" 560조 주담대 '시한폭탄' \"더는 못 버텨요\"…피 말리는 '영끌족'/2026년 12월 27일(일)/KBS"
-      },
-      {
-       "id": "vaQEpcrxt7U",
-       "title": "[🔴이슈] 철도·항공 인프라 이어 세무 당국·은행 줄줄이 뚫려…ECB \"현금 챙겨라\" 항복 선언?/2026년 12월 27일(일)/KBS"
       }
      ]
     },
@@ -72,7 +72,32 @@
      "kind": "뉴스",
      "name": "MBCNEWS",
      "id": "UCF4Wxdo3inmxP-Y59wXDsFw",
-     "lives": []
+     "lives": [
+      {
+       "id": "DBeBYhQnlh0",
+       "title": "‘대학사회가 묻는 민주주의, 정치는 어떻게 답할 것인가‘ 토론회 - [끝까지LIVE] MBC중계방송 2026년 12월 28일"
+      },
+      {
+       "id": "EhknnPXwCOQ",
+       "title": "더불어민주당 '청년 일자리 정책' 당·정·청년 연석회의 - [끝까지LIVE] MBC중계방송 2026년 12월 28일"
+      },
+      {
+       "id": "xt6v5jPShUA",
+       "title": "선관위 특검, 노태악 2차 소환…활동비 부당지급 의혹 추궁 - [끝까지LIVE] MBC중계방송 2026년 12월 28일"
+      },
+      {
+       "id": "tZPWyXF8JVU",
+       "title": "서울 등 수도권 아침까지 눈..출근길 비상, 이 시각 CCTV - [끝까지LIVE] MBC중계방송 2026년 12월 28일"
+      },
+      {
+       "id": "B0sMssoCE1o",
+       "title": "서울 등 수도권 눈 '펑펑'..출근길 비상, 日삿포로 눈폭탄..열차·공항마비, 관광객 발동동 - [핫이슈PLAY] MBC뉴스 2026년 12월 27일"
+      },
+      {
+       "id": "q9bM12ucTIY",
+       "title": "[ON AIR] 1위 뉴스채널, 24시간 최신 MBC뉴스"
+      }
+     ]
     },
     {
      "kind": "예능",
@@ -97,28 +122,16 @@
      "id": "UCkinYTS9IHqOEwR1Sze2JTw",
      "lives": [
       {
-       "id": "XstRzkH0-6o",
-       "title": "[LIVE] 눈길에 상수도 시설 덮쳐..100여 가구 단수 外 SBS 모닝와이드 12/28(월)"
+       "id": "BFTILfUp5vw",
+       "title": "[🔴이슈] 쿠바 연안에 미 군함·군용기 집결…전쟁 반발 확산 \"쿠바 공격 안돼\" 마가도 반대 / SBS 실시간 라이브"
       },
       {
-       "id": "t1UnyOWlH0E",
-       "title": "[🔴이슈] \"폐업률 80%\" 유령 시장에 '활기'.. 2030·외국인 '우르르' 몰려가 '싹쓸이' / SBS 실시간 라이브"
+       "id": "w993l_S2hb0",
+       "title": "[🔴이슈] 경주시 공무원, 근로자 데리러 갔다가…'인신매매 혐의' 캄보디아 프놈펜 구금 / SBS 실시간 라이브"
       },
       {
-       "id": "aReyoEHSgtI",
-       "title": "[🔴LIVE] 최강 한파에 서울 '최대 7cm' 눈, 월요일 출근길 '비상'...이 시각 서울 CCTV / SBS 실시간 라이브"
-      },
-      {
-       "id": "RX3eEaori5M",
-       "title": "[🔴LIVE] '조희대 탄핵 공개 반대' 곽상언 민주당 의원 기자회견 / SBS 실시간 라이브"
-      },
-      {
-       "id": "rlrQ4H2wa-M",
-       "title": "[🔴LIVE] 국회 조희대 탄핵소추단·법률대리인단, 첫 합동 기자간담회 / SBS 실시간 라이브"
-      },
-      {
-       "id": "YFEdxReN0rE",
-       "title": "[🔴LIVE] 정점식 국민의힘 원내대표, 현안 관련 기자간담회 / SBS 실시간 라이브"
+       "id": "7VUUMoNqb8E",
+       "title": "[🔴LIVE] 출근길 '빙판·살얼음' 비상...아침까지 최고 5cm 더 온다 / SBS 실시간 라이브"
       }
      ]
     },
@@ -145,20 +158,20 @@
      "id": "UCsU-I-vHLiaMfV_ceaYz5rQ",
      "lives": [
       {
-       "id": "ehDfqiw-EIQ",
-       "title": "[LIVE] '업계 최초' HBM4E 양산…SK하닉, AI 메모리 경쟁 선두 / JTBC News"
+       "id": "I6tfrcqYFZ0",
+       "title": "[LIVE] D-1, 조희대 탄핵심판 본격 시작...'탄핵 소추사유' 인정될까? / JTBC News"
       },
       {
-       "id": "XlfHo6HNGo8",
-       "title": "[LIVE] \"비난받아도 할 일 한다\"…이 대통령에 국힘 \"독재선언\" / JTBC News"
+       "id": "ovufVUnUOCA",
+       "title": "[LIVE] 이 대통령, 한은 노조위원장에 직격...\"선비정신 발휘하라\" / JTBC News"
       },
       {
-       "id": "82QTtqE36F8",
-       "title": "[LIVE] \"내년 3월 선고 가능\" 정면돌파…탄핵소추단이 꺼낸 주장엔 / JTBC News"
+       "id": "vnMDRk2e0GM",
+       "title": "[LIVE] 미군 공중급유기 집결에 긴장 고조…쿠바 \"항복 없다\" / JTBC News"
       },
       {
-       "id": "DDJBr17AhwY",
-       "title": "[LIVE] 저녁 되자 함박눈 '펑펑'…굵어진 눈발에 '출근길 어쩌나' / JTBC News"
+       "id": "gYjUEqRcuFM",
+       "title": "[LIVE] [속보] 트럼프 \"대중 반도체 수출통제법 서명 않겠다…미중관계 타격\" / JTBC News"
       }
      ]
     },
