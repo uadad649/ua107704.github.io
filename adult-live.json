@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:46:11+00:00",
+ "updated": "2026-12-29T23:57:40+00:00",
  "broadcasters": [
   {
    "key": "KBS",
@@ -10,28 +10,24 @@
      "id": "UCcQTRi69dsVYHN3exePtZ1A",
      "lives": [
       {
+       "id": "S4i56Yt_2BU",
+       "title": "[🔴이슈] 올해가 가기 전에 꼭 봐야 할 뉴스/2026년 12월 30일(수)/KBS"
+      },
+      {
+       "id": "AjTSxA2HbmU",
+       "title": "[🔴LIVE] 올해 마지막 국회 본회의/일몰법 처리 vs 필리버스터/​2026년 12월 30일(수)/KBS"
+      },
+      {
+       "id": "9gZD-XGL3TE",
+       "title": "[🔴LIVE] 멈추지 않는다! KBS 뉴스24"
+      },
+      {
        "id": "Y7yzu5MZlY0",
        "title": "[🔴이슈] 미국, 쿠바 한밤 기습…67년의 악연/2026년 12월 30일(수)/KBS"
       },
       {
        "id": "sqTQtUM-bS0",
        "title": "[🔴이슈] 초유의 대법원장 탄핵심판 시작...첫날 표정은?/2026년 12월 29일(수)/KBS"
-      },
-      {
-       "id": "q5VGIfMESY0",
-       "title": "[🔴이슈] 칠흑같은 밤 쿠바 때린 미국…트럼프의 폭주?/2026년 12월 29일(수)/KBS"
-      },
-      {
-       "id": "ZN5wrOdmcS0",
-       "title": "[🔴이슈] \"정치적 유불리 따른 주장 안 돼\"…이 대통령, 공공기관 이전 강행 의지/2026년 12월 29일(화)/KBS"
-      },
-      {
-       "id": "s1sUEwVqMGE",
-       "title": "[🔴이슈] 연말 기업 체감 경기 '비관적'…내년에도 찬바람 예상/2026년 12월 29일(화)/KBS"
-      },
-      {
-       "id": "kNLeJaALZMk",
-       "title": "[🔴LIVE] 올해 마지막 국회 본회의/일몰법 처리 vs 필리버스터/​2026년 12월 29일(화)/KBS"
       }
      ]
     },
@@ -74,6 +70,10 @@
      "id": "UCF4Wxdo3inmxP-Y59wXDsFw",
      "lives": [
       {
+       "id": "fdQ4mcyygO0",
+       "title": "국회 본회의.,국민의힘 필버에 범여도 비협조…일몰법 5건 연내 처리 불발 가능성 - [끝까지LIVE] MBC중계방송 2026년 12월 30일"
+      },
+      {
        "id": "Mt-me60AUtU",
        "title": "쿵! 쿵! 한밤중 32발 폭격..'취미용 드론'이 위협?..중국에 명분주나 '발칵'...탄핵론까지 '들썩' - [핫이슈PLAY] MBC뉴스 2026년 12월 29일"
       },
@@ -84,10 +84,6 @@
       {
        "id": "k4yuydmeELM",
        "title": "조희대 대법원장 탄핵심판 첫 변론준비기일.. 재판 현장 풀영상 - [끝까지LIVE] MBC중계방송 2026년 12월 29일"
-      },
-      {
-       "id": "1MykgWKw5aY",
-       "title": "청해부대 등 파병연장 동의안 4건 통과..국회 본회의 - [끝까지LIVE] MBC중계방송 2026년 12월 29일"
       },
       {
        "id": "q9bM12ucTIY",
@@ -118,24 +114,16 @@
      "id": "UCkinYTS9IHqOEwR1Sze2JTw",
      "lives": [
       {
-       "id": "eohpjYF40J4",
-       "title": "[🔴AI 동시통역] 유엔 안전보장이사회 긴급회의 / SBS 실시간 라이브"
+       "id": "lWaxgEN1oNg",
+       "title": "[🔴이슈] 국힘 내부서 잇단 '당대표 사퇴·비대위 전환' 요구…장동혁 \"흔들리지 않을 것\" / 배현진 \"간디 아냐...국민 눈엔 B급 지도부\" / SBS 실시간 라이브"
       },
       {
-       "id": "Mg2jLf5FxdM",
-       "title": "[🔴이슈] \"위헌·위법 추궁\" vs \"재판독립 침해\"..양측 대리인단의 핵심 공격 쟁점은? / SBS 실시간 라이브"
-      },
-      {
-       "id": "cdjmQSitsYo",
-       "title": "[🔴이슈] 트럼프 \"공습은 '1단계' 보복 시 강력 대응\"..트럼프가 서반구에서 노리는 것은? / SBS 실시간 라이브"
+       "id": "G7fOPQn5bbc",
+       "title": "[🔴속보] '혈맹' 쿠바 공습에 김정은 \"미, 금지선 또 넘어…트럼프엔 좋은 감정\" / SBS 실시간 라이브"
       },
       {
        "id": "geNA5hYAGGc",
        "title": "[🔴LIVE] 조희대 대법원장 탄핵 심판 첫 변론준비기일 풀영상 / SBS 실시간 라이브"
-      },
-      {
-       "id": "Y3uKvT2rHYY",
-       "title": "[🔴속보] 쿠바 대통령 \"빌어먹을, 항복은 없다\"..오늘 밤 유엔 안보리 긴급회의 개최 / SBS 실시간 속보 라이브"
       },
       {
        "id": "MqBRt8aSoRI",
@@ -166,24 +154,20 @@
      "id": "UCsU-I-vHLiaMfV_ceaYz5rQ",
      "lives": [
       {
-       "id": "4DQevwvSELg",
-       "title": "[LIVE] [단독] \"독성 참깨 한 곳뿐\" 선 그었는데…\"약품 냄새\" 업체 또 있었다 / JTBC News"
+       "id": "g4tuY_rkmmc",
+       "title": "[LIVE] \"불법 침략\" \"트럼프 옳아\"…안보리서 미·쿠바 정면 충돌 / JTBC News"
+      },
+      {
+       "id": "lfvTmL65x3A",
+       "title": "[LIVE] 트럼프 '취미용 드론'을 증거로?…'기밀 샜나' 또 수상한 베팅 / JTBC News"
+      },
+      {
+       "id": "okLlnVv3lgU",
+       "title": "[LIVE] 국회 본회의 / JTBC News"
       },
       {
        "id": "iFQHONAvgPE",
        "title": "[LIVE] \"새 해석 필요\" \"왜 대법원장만\"…'계엄 부작위' 치열한 공방 / JTBC News"
-      },
-      {
-       "id": "Apm88A3Rg1U",
-       "title": "[LIVE] \"가짜뉴스 본격 대응\" 지시한 대통령…\"돌멩이\" 도움 요청 / JTBC News"
-      },
-      {
-       "id": "M-u4a-epQkM",
-       "title": "[LIVE] 쿠바 경제 70% 쥔 비밀조직…트럼프, 정권 무너뜨려도 안 끝난다 / JTBC News"
-      },
-      {
-       "id": "O0AN0skGvFI",
-       "title": "[LIVE] [단독] 둔덕 고수한 그들의 '궤변'…참사 대책 사업까지 꼈다 / JTBC News"
       }
      ]
     },
