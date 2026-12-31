@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:49:40+00:00",
+ "updated": "2026-12-31T22:38:36+00:00",
  "broadcasters": [
   {
    "key": "KBS",
@@ -10,28 +10,28 @@
      "id": "UCcQTRi69dsVYHN3exePtZ1A",
      "lives": [
       {
+       "id": "x5UQhxwTdqQ",
+       "title": "[🔴LIVE] 이 시각 전국 해돋이 명소 CCTV...2027년 첫 태양 \"반갑다 붉은 양의 해!\"/2027년 1월 1일(금)/KBS"
+      },
+      {
+       "id": "RRzIVOltXwg",
+       "title": "[🔴속보] 대학 총학생회 공동행동 탄핵 규탄 후속 대응 발표/2027년 1월 1일(금)/KBS"
+      },
+      {
+       "id": "cUhVSF6YXHQ",
+       "title": "[🔴현장] 이재명 대통령 신년사/2027년 1월 1일(목)/KBS"
+      },
+      {
+       "id": "A1n9pWiJaAA",
+       "title": "[🔴이슈] 美 연준, \"내년에도 금리 인상\"…'빅스텝' 가능성도 거론/2027년 1월 1일(금)/KBS"
+      },
+      {
+       "id": "W8NSmTrJLFk",
+       "title": "[🔴LIVE] 특집 뉴스광장 : 2027년 막 올랐다…소망 담은 해맞이 - 1월 1일(금) / KBS"
+      },
+      {
        "id": "RbIqTY9DJ9w",
        "title": "[🔴LIVE][4원 생중계] 2026년 제야의 종 타종 현장…2027년 카운트다운 생중계/2026년 12월 31일(목)/KBS"
-      },
-      {
-       "id": "Oxht3FQRZXU",
-       "title": "[🔴이슈] '강남 1호' 반포현대 재초환 부담금 부과…1인당 2억여 원/2026년 12월 31일(목)/KBS"
-      },
-      {
-       "id": "mXClliwS7mw",
-       "title": "[🔴이슈] 최고가격제, 휘발유는 1일 0시 '해제'...등유·경유는 '유지'/2026년 12월 31일(목)/KBS"
-      },
-      {
-       "id": "F8X26ZbNsDQ",
-       "title": "[🔴이슈] 올해 소비자 물가 2.7%↑…3년 만 최대폭 상승/2026년 12월 31일(목)/KBS"
-      },
-      {
-       "id": "dhdE2Js_G2c",
-       "title": "[🔴속보] 대학 총학생회 공동행동 탄핵 규탄 후속 대응 발표/2026년 12월 31일(목)/KBS"
-      },
-      {
-       "id": "PZCjGtfpOzQ",
-       "title": "[🔴이슈] 美 연준, \"내년에도 금리 인상\"…'빅스텝' 가능성도 거론/2026년 12월 31일(목)/KBS"
       }
      ]
     },
@@ -74,28 +74,28 @@
      "id": "UCF4Wxdo3inmxP-Y59wXDsFw",
      "lives": [
       {
+       "id": "szrPo-Hyl1s",
+       "title": "2027년 더불어민주당 신년인사회 - [끝까지LIVE] MBC중계방송 2027년 1월 1일"
+      },
+      {
+       "id": "VjphHGs5yZs",
+       "title": "'달려간 간호사들'..'패딩 여중생 3인방'..2026년, 이웃을 살린 우리 곁의 '이분들' - [핫이슈PLAY] MBC뉴스 2027년 01월 01일"
+      },
+      {
+       "id": "-PF80v_bJ3A",
+       "title": "2027년 새해 밝았다‥곳곳 해맞이 인파 '북적' - [LIVE] MBC 뉴스투데이 2027년 1월 1일"
+      },
+      {
+       "id": "RCGz9ILiVP8",
+       "title": "이재명 대통령 2027년 정미년(丁未年) 신년사 - [현장PLAY] MBC뉴스 2027년 01월 01일"
+      },
+      {
        "id": "tiu0cqRKvV0",
        "title": "2027년 카운트다운 행사..이 시각 광화문 - [끝까지LIVE] MBC중계방송 2027년 01월 01일"
       },
       {
        "id": "lpACSeZoHHw",
        "title": "2027년 새해맞이 카운트다운 행사..이 시각 동대문디자인플라자(DDP) - [끝까지LIVE] MBC중계방송 2027년 01월 01일"
-      },
-      {
-       "id": "qhvjS7_wy5k",
-       "title": "'제야의 종' 타종 행사..이 시각 보신각 - [끝까지LIVE] MBC중계방송 2027년 01월 01일"
-      },
-      {
-       "id": "N1ZXy07_gUE",
-       "title": "쿠바 때리고 또 이란 공습 '저울질'..버티는 쿠바..트럼프 '출구 전략' 우려 - [핫이슈PLAY] MBC뉴스 2026년 12월 31일"
-      },
-      {
-       "id": "2F-mS8jlOuM",
-       "title": "[속보] '탄핵규탄' 대학생들 \"대학생 눈 못 가려\"..\"정치권 답변 없으면 1월 8일 2차 총궐기\" - [MBC뉴스속보] MBC뉴스 2026년 12월 31일"
-      },
-      {
-       "id": "q9bM12ucTIY",
-       "title": "[ON AIR] 1위 뉴스채널, 24시간 최신 MBC뉴스"
       }
      ]
     },
@@ -122,28 +122,28 @@
      "id": "UCkinYTS9IHqOEwR1Sze2JTw",
      "lives": [
       {
-       "id": "H2OFKbj7Ol8",
-       "title": "[❤️LIVE] 2027 정미년, 새해 첫 아기...사랑스러운 새해둥이들 모습 / SBS 실시간 라이브"
+       "id": "Looc2qzzzV0",
+       "title": "[🔴LIVE] 더불어민주당 김민석 대표, 2027년 신년인사회  / SBS 실시간 라이브"
       },
       {
-       "id": "Ji41JDdZP_U",
-       "title": "[🔴LIVE] 새해 첫날 영하 16도 '강추위'..전국 눈비 '해넘이 보기 어려워' / 이 시각 CCTV / SBS 실시간 라이브"
+       "id": "ZHd6ostM9qs",
+       "title": "[🔴LIVE] '붉은 양의 해' 2027 정미년 새해 첫 일출.. 이 시각 전국 해돋이 명소 CCTV 생중계 / SBS 실시간 라이브"
       },
       {
-       "id": "hIQlJ_zWhAc",
-       "title": "[🔴LIVE] 롯데월드타워 새해 맞이 카운트다운 / SBS 실시간 라이브"
+       "id": "Kx9GBONcyME",
+       "title": "[LIVE] SBS 특집 모닝와이드/ 1/1(금)"
       },
       {
-       "id": "K2PPSyrb1JE",
-       "title": "[🔴LIVE] 'DDP 불꽃쇼' 새해 맞이 카운트다운 / SBS 실시간 라이브"
+       "id": "44gKq-O3HJk",
+       "title": "[🔴LIVE] 2027 정미년 새해 붉은 양의 해 첫 해돋이 생중계 / SBS 실시간 라이브"
+      },
+      {
+       "id": "De9wpJLIZy8",
+       "title": "[🔴속보] \"이제부터 민생 역전의 시간\" 이재명 대통령 2027년 신년사 / SBS 속보라이브"
       },
       {
        "id": "fWr8BOX_OkY",
        "title": "[🔴LIVE] 🐑'붉은 양의 해'🐑 새해 맞이 보신각 제야의 종 타종행사 / SBS 실시간 라이브"
-      },
-      {
-       "id": "IVqUKwIJ4FM",
-       "title": "[🔴속보] \"트럼프, 이란 대규모 공격 재개 검토…각료회의 소집\"...이란 외무 \"미국 재공격 땐 중동 전체 위협…만반 준비\" / SBS 실시간 라이브"
       }
      ]
     },
@@ -170,24 +170,28 @@
      "id": "UCsU-I-vHLiaMfV_ceaYz5rQ",
      "lives": [
       {
-       "id": "eBWRXvfVino",
-       "title": "[LIVE] 2027 롯데월드타워 더 카운트다운🎆/ JTBC News"
+       "id": "XoDIbIKZn4g",
+       "title": "[LIVE] 더불어민주당 2027년 신년 인사회 / JTBC News"
+      },
+      {
+       "id": "1P0Fsiazcyw",
+       "title": "[LIVE] 2027 새해맞이 카운트다운...부산 광안리 드론쇼 / JTBC News"
+      },
+      {
+       "id": "lcMOZ1PSrRs",
+       "title": "[LIVE] 2027 정미년 새해 첫 일출...이 시각 상암 하늘공원 / JTBC News"
+      },
+      {
+       "id": "8GEtkdePXk8",
+       "title": "[LIVE] 2027 이재명 대통령 신년사 / JTBC News"
       },
       {
        "id": "mPvIV2xlU60",
        "title": "[LIVE] [속보] 정부, 임시국무회의 열고 일몰법 5건 의결 / JTBC News"
       },
       {
-       "id": "--tV7E-WoEs",
-       "title": "[LIVE] 제야의 종 타종행사...이 시각 보신각 /JTBC News"
-      },
-      {
        "id": "C2Ga-mttBVU",
        "title": "[LIVE] [단독] \"직무정지 당연\"하다더니…'조희대 측 과거' 꺼내 역공 / JTBC News"
-      },
-      {
-       "id": "XLzLfEIJk0g",
-       "title": "[LIVE] \"더는 두고보지 않겠다\" 경고…결국 해 넘기는 '집안싸움' / JTBC News"
       }
      ]
     },
