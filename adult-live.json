@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:51:05+00:00",
+ "updated": "2026-12-31T01:41:04+00:00",
  "broadcasters": [
   {
    "key": "KBS",
@@ -10,28 +10,28 @@
      "id": "UCcQTRi69dsVYHN3exePtZ1A",
      "lives": [
       {
+       "id": "Jfit-THoQdc",
+       "title": "[🔴LIVE] 더불어민주당 정책조정회의/2026년 12월 31일(목)/KBS"
+      },
+      {
+       "id": "9ipzXrifp1c",
+       "title": "[🔴이슈] 쿠바 대통령 \"무릎 꿇지 않겠다\"..트럼프 탄핵론도/2026년 12월 31일(목)/KBS"
+      },
+      {
+       "id": "h43zm9W8Wss",
+       "title": "[🔴LIVE] 국민의힘/靑 현장 최고위원회의/2026년 12월 31일(목)/KBS"
+      },
+      {
+       "id": "5WK90KMJwjU",
+       "title": "[🔴이슈] 미국, 쿠바 한밤 기습…67년의 악연/2026년 12월 31일(목)/KBS"
+      },
+      {
+       "id": "1BdPYpdIK3Y",
+       "title": "[🔴이슈] AI 선정 2026년 KBS 10대 뉴스/2026년 12월 31일(목)/KBS"
+      },
+      {
        "id": "1CyZeWFcgi8",
        "title": "[🔴LIVE] 멈추지 않는다! KBS 뉴스24"
-      },
-      {
-       "id": "Hz7LjKU-6Sc",
-       "title": "[🔴이슈] 달리던 버스가 멈춰섰다…심폐소생술로 쓰러진 승객 살린 버스기사들/2026년 12월 30일(수)/KBS"
-      },
-      {
-       "id": "Xqhh-S97kKo",
-       "title": "[🔴이슈] '구천피' 환호 뒤 '오천피' 추락…'롤러코스터' 같았던 2026년 경제/2026년 12월 30일(수)/KBS"
-      },
-      {
-       "id": "kMsu7lS9wBo",
-       "title": "[🔴LIVE] 올해 마지막 국회 본회의/일몰법 처리 vs 필리버스터/​2026년 12월 30일(수)/KBS"
-      },
-      {
-       "id": "4FMOMATNvYs",
-       "title": "[🔴이슈] 믿었던 국민연금마저 수익률 10%대 깨졌다/2026년 12월 30일(수)/KBS"
-      },
-      {
-       "id": "pLVomu8vg0U",
-       "title": "[🔴속보] 방미통위, 유진이엔티 YTN 최다액출자자 변경승인 직권 취소/2026년 12월 30일(화)/KBS"
       }
      ]
     },
@@ -56,12 +56,7 @@
      "kind": "드라마",
      "name": "KBS Drama",
      "id": "UChpjIaEgwtDZtmWEkzFulSA",
-     "lives": [
-      {
-       "id": "Cvuip6DvACs",
-       "title": "[🔴LIVE] KBS드라마 🔥24시간 무한 스트리밍🔥황금빛 내 인생 - 넝쿨당 - 왕가네식구들-한다다-신사와아가씨 #드라마  KBS방송"
-      }
-     ]
+     "lives": []
     }
    ]
   },
@@ -72,7 +67,32 @@
      "kind": "뉴스",
      "name": "MBCNEWS",
      "id": "UCF4Wxdo3inmxP-Y59wXDsFw",
-     "lives": []
+     "lives": [
+      {
+       "id": "IbjIIYWb2Ys",
+       "title": "국민의힘 정점식 원내대표, 현안 관련 기자간담회 - [끝까지LIVE] MBC중계방송 2026년 12월 31일"
+      },
+      {
+       "id": "NBav01D-_EE",
+       "title": "국민의힘, '지방이전' 기관 노조 만난다…오늘 긴급 간담회 - [끝까지LIVE] MBC중계방송 2026년 12월 31일"
+      },
+      {
+       "id": "-VV7RiYagHU",
+       "title": "더불어민주당 정책조정회의 - [끝까지LIVE] MBC중계방송 2026년 12월 31일"
+      },
+      {
+       "id": "jWxuMuu5S9I",
+       "title": "조국혁신당 최고위원회의 - [끝까지LIVE] MBC중계방송 2026년 12월 31일"
+      },
+      {
+       "id": "1iOD-d8DTww",
+       "title": "국민의힘 최고위원회의 - [끝까지LIVE] MBC중계방송 2026년 12월 31일"
+      },
+      {
+       "id": "7HtTH5eQA5k",
+       "title": "[속보] 러-우크라 휴전 돌입..포로 교환도 시작..트럼프-푸틴  40분 통화..새해 '종전' 기대 - [MBC뉴스속보] MBC뉴스 2026년 12월 31일"
+      }
+     ]
     },
     {
      "kind": "예능",
@@ -97,28 +117,28 @@
      "id": "UCkinYTS9IHqOEwR1Sze2JTw",
      "lives": [
       {
-       "id": "HWGM4GuTUjk",
-       "title": "[🔴이슈] 9천피 환호에서 5천피 한숨까지..개미들 '29조 손실' 눈물 / SBS 실시간 라이브"
+       "id": "bJ4wXbTuA0M",
+       "title": "[🔴LIVE] 정점식 원내대표 현안 관련 백브리핑 생중계 / SBS 실시간 라이브"
       },
       {
-       "id": "wDWIWlvQdb0",
-       "title": "[🔴이슈] 쿠바대사 \"방어할 준비..군사역량 갖는 건 국제법 위반 아냐\"..중국·러시아에 무력 사용 명분 주나 / SBS 실시간 라이브"
+       "id": "n1VAmcbzHJY",
+       "title": "[🔴LIVE] 국회 조희대 대법원장 탄핵소추단 정례회의 백브리핑 / SBS 실시간 라이브"
+      },
+      {
+       "id": "OjPgOm0imuU",
+       "title": "[🔴LIVE] 국민의힘, '지방 이전' 공공기관 노동조합 긴급간담회 생중계 / SBS 실시간 라이브"
+      },
+      {
+       "id": "-lJmVVUdT0A",
+       "title": "[🔴이슈] 새해 첫날부터 체감 '영하 20도'..\"눈 온다던데\" 일출 볼 수 있을까 / SBS 실시간 라이브"
+      },
+      {
+       "id": "NNcCsbJgabI",
+       "title": "[🔴속보] \"일단 공습\" 후속 계획 없었던 트럼프..쿠바 \"절대 무릎 꿇지 않겠다\" / SBS 실시간 라이브"
       },
       {
        "id": "CPyeSRyuayU",
        "title": "[🔴이슈] 김정은, 쿠바 공습 '강력 규탄'..\"미국은 야만적, 트럼프엔 좋은 감정\" / SBS 실시간 라이브"
-      },
-      {
-       "id": "AIG0JzLc4Qg",
-       "title": "[🔴속보] 이정현 검찰총장 후보자 퇴근길 / SBS 실시간 라이브"
-      },
-      {
-       "id": "KZ_VELk9IgM",
-       "title": "[🔴이슈] 미, 쿠바 ‘드론 생산시설’ 폭격했다더니…가정용 제품 가득한 곳에 '폭탄 32발' 꽂은 미국 / SBS 실시간 라이브"
-      },
-      {
-       "id": "4VhJ_g51P1s",
-       "title": "[🔴이슈] \"다 죽게 생겼어\" 100km 떨어진 제주 어장까지 덮쳤다..'진도 기름 유출'에 주민들 '울분' / SBS 실시간 라이브"
       }
      ]
     },
@@ -145,16 +165,20 @@
      "id": "UCsU-I-vHLiaMfV_ceaYz5rQ",
      "lives": [
       {
-       "id": "xxyijEfkubc",
-       "title": "[LIVE] [단독] '신차 의무' 페달 오조작 방지 장치…사실상 무용지물? / JTBC News"
+       "id": "Iu0Hj_DetdI",
+       "title": "[LIVE] 국민의힘 정점식, 현안 관련 백브리핑 / JTBC News"
       },
       {
-       "id": "hv8LgGjCiLk",
-       "title": "[LIVE] 뒤숭숭한 민주당…\"자신없다\" 김의겸은 탄핵소추단 사퇴 / JTBC News"
+       "id": "Q9jfGT_FZdQ",
+       "title": "[LIVE] 공습 뒤 꼬인 쿠바 협상…푸틴까지 끼어들었다 / JTBC News"
       },
       {
-       "id": "G8pYqgYzx4I",
-       "title": "[LIVE] 트럼프 좋고 \"미국은 불량배\"…철저히 무시당한 한국, 왜? / JTBC News"
+       "id": "a01IRzDmZh8",
+       "title": "[LIVE] 공습 후 쿠바에 미국인 최대 1만2000명 고립…외교관마저 발 묶였다 / JTBC News"
+      },
+      {
+       "id": "GkaJRtK1D0o",
+       "title": "[LIVE] 국회 본회의 / JTBC News"
       }
      ]
     },
