@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:15:30+00:00",
+ "updated": "2027-01-02T14:45:23+00:00",
  "broadcasters": [
   {
    "key": "KBS",
@@ -10,20 +10,12 @@
      "id": "UCcQTRi69dsVYHN3exePtZ1A",
      "lives": [
       {
-       "id": "iDJVpzkjAmU",
-       "title": "[🔴현장] 국민의힘 \"이 대통령 신년사, 5000자 넘는 분량에도 대법원장 탄핵엔 침묵\"/2027년 1월 2일(토)/KBS"
+       "id": "pLjzhuy4kaQ",
+       "title": "[🔴이슈] \"2027년 역대 가장 뜨거울 것\"…기후재난에도 온실가스 '더딘 감축'/2027년 1월 2일(토)/KBS"
       },
       {
-       "id": "TXd-a4rVMqs",
-       "title": "[🔴현장] 탄핵소추단, 조희대 가처분 신청 움직임에 \"소송 지연 의도\"/2027년 1월 2일(토)/KBS"
-      },
-      {
-       "id": "x92vuyVe6eY",
-       "title": "[🔴이슈] 김정은 \"미사일 시험 성공\" 증명 자료는 공개 안해/2027년월 1일 2일(토)/KBS"
-      },
-      {
-       "id": "GzepRGaqO9g",
-       "title": "[🔴이슈] 미국·이스라엘 이란 공격 재개/2027년월 1일 2일(토)/KBS"
+       "id": "SXshIfFlgmY",
+       "title": "[🔴이슈] 트럼프 \"현대전 사상 유례 찾기 힘든 규모로 이란 타격\"/2027년 1월 2일(토)/KBS"
       },
       {
        "id": "fu1I_AVsBTQ",
@@ -32,6 +24,10 @@
       {
        "id": "h6C7-oPwDOU",
        "title": "[🔴이슈] 매서운 한파 전국이 '꽁꽁'/2027년월 1일 2일(토)/KBS"
+      },
+      {
+       "id": "BQGZwIIMxGY",
+       "title": "[🔴LIVE] 멈추지 않는다! KBS 뉴스24"
       }
      ]
     },
@@ -74,8 +70,16 @@
      "id": "UCF4Wxdo3inmxP-Y59wXDsFw",
      "lives": [
       {
-       "id": "uAqXc5f9-B0",
-       "title": "'美 이란공격 재개' 외교부, 재외국민보호 대책회의..임웅순 장관 주재 - [현장PLAY] MBC뉴스 2027년 01월 02일"
+       "id": "iK5u2JFRGTo",
+       "title": "이란 '대규모 공습' 재개..트럼프 미국 대통령 기자회견 생중계..이 시각 마러라고  - [끝까지LIVE] MBC중계방송 2027년 01월 02일"
+      },
+      {
+       "id": "83oy5AsdQvQ",
+       "title": "\"다녀가시면 그만이잖아요\" 12·29 여객기 참사 유족 울분.. 2년간 현지 엔진 조사·책임자 처벌 '0건' - [핫이슈PLAY] MBC뉴스 2027년 01월 02일"
+      },
+      {
+       "id": "Tp6OxsVupYg",
+       "title": "[속보] '미군 최대 비핵폭탄' 투하..모즈타바 생사 불명..이란, 미사일 보복 '난타전'..중동 '전면전 위기' 고조 - [MBC뉴스속보] MBC뉴스 2027년 01월 02일"
       },
       {
        "id": "6lZHlmdHDDE",
@@ -87,15 +91,7 @@
       },
       {
        "id": "hI4yzp2vN_8",
-       "title": "[속보] 미·이스라엘 '대규모 공습'..모즈타바 참수 시도..이란 미사일 반격..\"텔아비브·두바이 폭발음\" - [MBC뉴스속보] MBC뉴스"
-      },
-      {
-       "id": "z6Jlqyfdiyo",
-       "title": "카슈미르의 '폭설'..12월에 '열사병'..슈퍼 엘니뇨..\"재앙은 시작\" 경고 - [핫이슈PLAY] MBC뉴스 2027년 01월 02일"
-      },
-      {
-       "id": "q9bM12ucTIY",
-       "title": "[ON AIR] 1위 뉴스채널, 24시간 최신 MBC뉴스"
+       "title": "[속보] 미·이스라엘 '대규모 공습'..모즈타바 참수 시도..이란 미사일 반격..\"텔아비브·두바이 폭발음\" - [MBC뉴스속보] MBC뉴스 2027년 01월 02일"
       }
      ]
     },
@@ -122,16 +118,16 @@
      "id": "UCkinYTS9IHqOEwR1Sze2JTw",
      "lives": [
       {
-       "id": "7lsf2YB_PE0",
-       "title": "[🔴LIVE] 대법원장 탄핵 소추단 기자회견 \"가처분, 탄핵 가능성만 높일 것\" / SBS 실시간 라이브"
+       "id": "3Mo2ue-fHwk",
+       "title": "[🔴이슈] 인생에서 너무 늦은 때란 없습니다 / SBS 실시간 라이브"
       },
       {
-       "id": "R4GxQIqyFbc",
+       "id": "YXGbmL9I9rw",
        "title": "[🔴LIVE] SBS 뉴스 특보-미국, 이란 공습 재개 / SBS 실시간 라이브"
       },
       {
-       "id": "ibr2w6XD4QY",
-       "title": "[🔴이슈] '고용 한파'인데 대졸 취업률 상승?..프리랜서만 늘었다 / SBS 이슈라이브"
+       "id": "7lsf2YB_PE0",
+       "title": "[🔴LIVE] 대법원장 탄핵 소추단 기자회견 \"가처분, 탄핵 가능성만 높일 것\" / SBS 실시간 라이브"
       }
      ]
     },
@@ -158,24 +154,16 @@
      "id": "UCsU-I-vHLiaMfV_ceaYz5rQ",
      "lives": [
       {
-       "id": "XsTMOZB--iw",
-       "title": "[LIVE] 한준호, 새해 첫 현장 행보로 '기름 유출 피해' 제주행…\"모든 지원 아끼지 않겠다\" / JTBC News"
+       "id": "lEn9zqLIWXA",
+       "title": "[LIVE] [속보] 트럼프 \"민주당과 단합한다면 전쟁 일주일 안에 끝낼 것\" / JTBC News"
       },
       {
-       "id": "Dx2RIRLlCTQ",
-       "title": "[LIVE] 임웅순 \"중동 충돌 장기화 가능성…유가·공급망 불안 우려” / JTBC News"
+       "id": "OhnwUju3qoU",
+       "title": "[LIVE] 조희대 가처분 검토 놓고 공방…\"노골적 시간끌기\" vs \"방어권\" / JTBC News"
       },
       {
-       "id": "R_sMvs1_baI",
-       "title": "[LIVE] 트럼프, 이란 최고지도자 사망 가능성 최대 70% 언급 / JTBC News"
-      },
-      {
-       "id": "duqXBaYqdps",
-       "title": "[LIVE] 탄핵소추단 \"'조희대 가처분' 파면 앞당길 것\" / JTBC News"
-      },
-      {
-       "id": "XInc1C3XjH8",
-       "title": "[LIVE] 미, 이란에 '폭탄의 어머니' 투하…\"가장 강력한 재래식 폭탄\" / JTBC News"
+       "id": "xI8FICPG7OQ",
+       "title": "[LIVE] \"공습 없다\"더니 새해 벽두 결단…말 바꾼 트럼프, 속내는 / JTBC News"
       },
       {
        "id": "XLqedR1RgiA",
